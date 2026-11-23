@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: loupe\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/loupe/-/issues\n"
-"POT-Creation-Date: 2026-10-29 18:47+0000\n"
-"PO-Revision-Date: 2026-11-05 12:48+0400\n"
+"POT-Creation-Date: 2026-11-20 13:20+0000\n"
+"PO-Revision-Date: 2026-11-23 14:01+0400\n"
 "Last-Translator: Ramal Rəhimov <jhoaluman@gmail.com>\n"
 "Language-Team: Azerbaijani <contact@azelinux.com>\n"
 "Language: az\n"
@@ -20,7 +20,7 @@ msgstr ""
 
 #: data/org.gnome.Loupe.desktop.in.in:2
 #: data/org.gnome.Loupe.metainfo.xml.in.in:6 src/about.rs:32
-#: src/widgets/image_window.rs:879
+#: src/widgets/image_window.rs:884
 msgid "Image Viewer"
 msgstr "Şəkil baxıcısı"
 
@@ -101,7 +101,7 @@ msgstr "Yeni pəncərə"
 #: data/resources/shortcuts-dialog.ui:45
 msgctxt "shortcut window"
 msgid "Open Help"
-msgstr "Köməyi aç"
+msgstr "\"Yardım\"ı aç"
 
 #: data/resources/shortcuts-dialog.ui:51
 msgctxt "shortcut window"
@@ -146,19 +146,19 @@ msgstr "Son şəkil"
 #: data/resources/shortcuts-dialog.ui:116
 msgctxt "shortcut window"
 msgid "Rotate Image"
-msgstr "Şəkli döndər"
+msgstr "Şəkli fırlat"
 
 #: data/resources/shortcuts-dialog.ui:119
 #: data/resources/shortcuts-dialog.ui:253
 msgctxt "shortcut window"
 msgid "Rotate Clockwise"
-msgstr "Saat əqrəbi istiqamətində döndər"
+msgstr "Saat əqrəbi istiqamətində fırlat"
 
 #: data/resources/shortcuts-dialog.ui:125
 #: data/resources/shortcuts-dialog.ui:259
 msgctxt "shortcut window"
 msgid "Rotate Counterclockwise"
-msgstr "Saat əqrəbinin əksinə döndər"
+msgstr "Saat əqrəbinin əksinə fırlat"
 
 #: data/resources/shortcuts-dialog.ui:133
 msgctxt "shortcut window"
@@ -263,7 +263,7 @@ msgstr "Fərqli saxla"
 #: data/resources/shortcuts-dialog.ui:247
 msgctxt "shortcut window"
 msgid "Cancel"
-msgstr "Ləğv et"
+msgstr "İmtina"
 
 #: data/resources/shortcuts-dialog.ui:265
 msgctxt "shortcut window"
@@ -283,13 +283,16 @@ msgstr "Kəsməni tətbiq et"
 #. Translators: Replace "translator-credits" with your names, one name per line
 #: src/about.rs:45
 msgid "translator-credits"
-msgstr "Ramal Rəhimov <jhoaluman@gmail.com>"
+msgstr ""
+"translator-credits\n"
+"Ramal Rəhimov <jhoaluman@gmail.com>\n"
+"Nicat Xalid <nicat.m@pm.me>"
 
 #: src/about.rs:46
 msgid "Copyright © 2020–2024 Christopher Davis et al."
 msgstr "Müəllif hüquqları © 2020–2024 Christopher Davis və başqaları."
 
-#: src/file_model.rs:211
+#: src/file_model.rs:213
 msgid "Could not list other files in directory."
 msgstr "Qovluqdakı digər faylları sadalamaq mümkün olmadı."
 
@@ -308,86 +311,87 @@ msgstr "boz çalar"
 msgid "\\u{192}\\u{2215}{}"
 msgstr "\\u{192}\\u{2215}{}"
 
-#. Translators: Fractional exposure time (photography) in seconds
-#: src/metadata.rs:303
+#. Translators: Fractional exposure time (photography) in
+#. seconds
+#: src/metadata.rs:304
 msgid "1\\u{2215}{}\\u{202F}s"
 msgstr "1\\u{2215}{}\\u{202F}s"
 
 #. Translators: Exposure time (photography) in seconds
-#: src/metadata.rs:311
+#: src/metadata.rs:312
 msgid "{}\\u{202F}s"
 msgstr "{}\\u{202F}s"
 
-#: src/metadata.rs:325
+#: src/metadata.rs:326
 msgid "{}\\u{202F}mm"
 msgstr "{}\\u{202F}mm"
 
 #. Translators: short for "north" in GPS coordinate
-#: src/metadata.rs:415
+#: src/metadata.rs:417
 msgid "N"
 msgstr "Şm"
 
 #. Translators: short for "south" in GPS coordinate
-#: src/metadata.rs:419
+#: src/metadata.rs:421
 msgid "S"
 msgstr "C"
 
 #. Translators: short for "east" in GPS coordinate
-#: src/metadata.rs:428
+#: src/metadata.rs:430
 msgid "E"
 msgstr "Şr"
 
 #. Translators: short for "west" in GPS coordinate
-#: src/metadata.rs:432
+#: src/metadata.rs:434
 msgid "W"
 msgstr "Q"
 
-#: src/metadata.rs:513 src/metadata.rs:526
+#: src/metadata.rs:515 src/metadata.rs:528
 msgid "Display P3"
 msgstr "Display P3"
 
-#: src/metadata.rs:516 src/metadata.rs:528
+#: src/metadata.rs:518 src/metadata.rs:530
 msgid "sRGB"
 msgstr "sRGB"
 
-#: src/metadata.rs:519 src/metadata.rs:525
+#: src/metadata.rs:521 src/metadata.rs:527
 msgid "DCI P3"
 msgstr "DCI P3"
 
-#: src/metadata.rs:527
+#: src/metadata.rs:529
 msgid "Rec.2020"
 msgstr "Rec.2020"
 
-#: src/metadata.rs:529 src/metadata.rs:537
+#: src/metadata.rs:531 src/metadata.rs:539
 msgid "Unspecified"
 msgstr "Göstərilməyib"
 
-#: src/metadata.rs:530 src/metadata.rs:539 src/metadata.rs:549
+#: src/metadata.rs:532 src/metadata.rs:541 src/metadata.rs:551
 #, rust-format
 msgid "Unknown ({})"
 msgstr "Naməlum ({})"
 
-#: src/metadata.rs:536
+#: src/metadata.rs:538
 msgid "ICtCp"
 msgstr "ICtCp"
 
-#: src/metadata.rs:545
+#: src/metadata.rs:547
 msgid "DCI (Gamma 2.6)"
 msgstr "DCI (Qamma 2.6)"
 
-#: src/metadata.rs:546
+#: src/metadata.rs:548
 msgid "PQ"
 msgstr "PQ"
 
-#: src/metadata.rs:547
+#: src/metadata.rs:549
 msgid "sRGB (Piecewise Gamma 2.4)"
 msgstr "sRGB (Hissəli Qamma 2.4)"
 
 #. / Returns localized date + time format
-#. Translators: This is the date and time format we use in metadata output etc.
-#. The format has to follow <https://docs.gtk.org/glib/method.DateTime.format.html>
-#. The default is already translated. Don't change if you are not sure what to
-#. use.
+#. Translators: This is the date and time format we use in metadata output
+#. etc. The format has to follow <https://docs.gtk.org/glib/method.DateTime.format.html>
+#. The default is already translated. Don't change if you are not sure what
+#. to use.
 #: src/util.rs:39
 msgid "%x %X"
 msgstr "%x %X"
@@ -475,7 +479,7 @@ msgstr "Portret istiqaməti"
 #: src/widgets/edit/crop.ui:252 src/widgets/image_page.ui:15
 #: src/widgets/image_window.ui:25
 msgid "Rotate"
-msgstr "Döndər"
+msgstr "Fırlat"
 
 #: src/widgets/edit/crop.ui:261 src/widgets/edit/crop.ui:407
 msgid "Rotate Counter Clockwise"
@@ -483,7 +487,7 @@ msgstr "Saat əqrəbinin əksinə döndər"
 
 #: src/widgets/edit/crop.ui:268
 msgid "Rotate Clockwise"
-msgstr "Saat əqrəbi istiqamətində döndər"
+msgstr "Saat əqrəbi istiqamətində fırlat"
 
 #: src/widgets/edit/crop.ui:278
 msgid "Flip"
@@ -497,11 +501,11 @@ msgstr "Üfüqi əks etdir"
 msgid "Mirror Vertically"
 msgstr "Şaquli əks etdir"
 
-#: src/widgets/edit/crop.ui:306 src/widgets/edit/crop.ui:429
+#: src/widgets/edit/crop.ui:306 src/widgets/edit/crop.ui:438
 msgid "_Reset"
 msgstr "_Sıfırla"
 
-#: src/widgets/edit/crop.ui:307 src/widgets/edit/crop.ui:431
+#: src/widgets/edit/crop.ui:307 src/widgets/edit/crop.ui:430
 msgid "Undo Changes in this View"
 msgstr "Bu görünüşdəki dəyişiklikləri geri qaytar"
 
@@ -509,47 +513,48 @@ msgstr "Bu görünüşdəki dəyişiklikləri geri qaytar"
 msgid "Crop Selection"
 msgstr "Seçimi kəs"
 
-#. Translators: Filename suffix, {} is replaced by a number
-#: src/widgets/edit_window.rs:207
+#. Translators: Filename suffix, {} is replaced by a
+#. number
+#: src/widgets/edit_window.rs:208
 #, rust-format
 msgid " (Edited)"
 msgid_plural " (Edited {})"
 msgstr[0] " (Redaktə edilib)"
 msgstr[1] " (Redaktə edilib {})"
 
-#: src/widgets/edit_window.rs:292
+#: src/widgets/edit_window.rs:293
 msgid "Moving Original to Trash"
 msgstr "Orijinal zibil qutusuna köçürülür"
 
-#: src/widgets/edit_window.rs:306 src/widgets/edit_window.rs:335
+#: src/widgets/edit_window.rs:307 src/widgets/edit_window.rs:336
 msgid "Failed to save image."
 msgstr "Şəkli saxlamaq mümkün olmadı."
 
-#: src/widgets/edit_window.rs:315
+#: src/widgets/edit_window.rs:316
 msgid "Finalizing Save Operation"
 msgstr "Saxlama əməliyyatı yekunlaşdırılır"
 
-#: src/widgets/edit_window.rs:367
+#: src/widgets/edit_window.rs:368
 msgid "Editing Image"
 msgstr "Şəkil redaktə edilir"
 
-#: src/widgets/edit_window.rs:384
+#: src/widgets/edit_window.rs:385
 msgid "Failed to edit image."
 msgstr "Şəkli redaktə etmək mümkün olmadı."
 
-#: src/widgets/edit_window.rs:391
+#: src/widgets/edit_window.rs:392
 msgid "Saving Image"
 msgstr "Şəkil saxlanılır"
 
-#: src/widgets/edit_window.rs:410
+#: src/widgets/edit_window.rs:411
 msgid "Failed to Save Image"
 msgstr "Şəkli saxlamaq mümkün olmadı"
 
-#: src/widgets/edit_window.rs:526
+#: src/widgets/edit_window.rs:527
 msgid "Save Changes?"
 msgstr "Dəyişikliklər saxlanılsın?"
 
-#: src/widgets/edit_window.rs:528
+#: src/widgets/edit_window.rs:529
 msgid ""
 "There are unsaved image editing changes. Closing without saving will "
 "permanently lose these modifications."
@@ -557,21 +562,21 @@ msgstr ""
 "Saxlanılmamış şəkil redaktə dəyişiklikləri var. Saxlamadan bağlasanız, bu "
 "dəyişikliklər həmişəlik itiriləcək."
 
-#: src/widgets/edit_window.rs:532 src/widgets/image_window.rs:700
+#: src/widgets/edit_window.rs:533 src/widgets/image_window.rs:705
 msgid "Cancel"
-msgstr "Ləğv et"
+msgstr "İmtina"
 
-#: src/widgets/edit_window.rs:533
+#: src/widgets/edit_window.rs:534
 msgid "Discard"
 msgstr "İmtina et"
 
-#: src/widgets/edit_window.rs:534
+#: src/widgets/edit_window.rs:535
 msgid "Save"
 msgstr "Saxla"
 
 #: src/widgets/edit_window.ui:64
 msgid "_Cancel"
-msgstr "_Ləğv et"
+msgstr "_İmtina"
 
 #: src/widgets/edit_window.ui:71
 msgid "_Save"
@@ -627,7 +632,7 @@ msgstr "Xəta mesajını kopyala"
 msgid "Report _Issue"
 msgstr "_Problem bildir"
 
-#: src/widgets/image_page.rs:225
+#: src/widgets/image_page.rs:224
 #, rust-format
 msgid ""
 "No image loaders available. Maybe the “glycin-loaders” package with "
@@ -636,26 +641,26 @@ msgstr ""
 "Əlçatan şəkil yükləyicisi yoxdur. Ola bilsin ki, “{}” uyğunluq versiyalı "
 "“glycin-loaders” paketi quraşdırılmayıb."
 
-#: src/widgets/image_page.rs:243
+#: src/widgets/image_page.rs:242
 #, rust-format
 msgid "The image format “{} ({})” is known but not installed."
 msgstr "“{} ({})” şəkil formatı məlumdur, lakin quraşdırılmayıb."
 
-#: src/widgets/image_page.rs:251
+#: src/widgets/image_page.rs:250
 #, rust-format
 msgid "Unknown image format “{} ({}).”"
 msgstr "Naməlum şəkil formatı “{} ({})”."
 
-#: src/widgets/image_page.rs:260
+#: src/widgets/image_page.rs:258
 msgid "There is not enough free memory available to load this image."
 msgstr "Bu şəkli yükləmək üçün kifayət qədər boş yaddaş yoxdur."
 
-#: src/widgets/image_page.rs:267
+#: src/widgets/image_page.rs:265
 #, rust-format
 msgid "Failed to load image file: {}"
 msgstr "Şəkil faylını yükləmək mümkün olmadı: {}"
 
-#: src/widgets/image_page.rs:272
+#: src/widgets/image_page.rs:271
 msgid "Either the image file is corrupted or it contains unsupported elements."
 msgstr "Şəkil faylı ya zədələnib, ya da dəstəklənməyən elementlər ehtiva edir."
 
@@ -693,19 +698,19 @@ msgstr "_Yenidən yüklə"
 
 #: src/widgets/image_page.ui:123 src/widgets/image_window.ui:101
 msgid "Rotate Left"
-msgstr "Sola döndər"
+msgstr "Sola fırlat"
 
 #: src/widgets/image_page.ui:133 src/widgets/image_window.ui:111
 msgid "Rotate Right"
-msgstr "Sağa döndər"
+msgstr "Sağa fırlat"
 
-#. Translators: This is a toast notification, informing the user that
-#. an image has been set as background.
-#: src/widgets/image_view.rs:870
+#. Translators: This is a toast notification, informing the user
+#. that an image has been set as background.
+#: src/widgets/image_view.rs:871
 msgid "Set as background."
 msgstr "Arxa plan kimi təyin edildi."
 
-#: src/widgets/image_view.rs:876
+#: src/widgets/image_view.rs:877
 msgid "Could not set background."
 msgstr "Arxa planı təyin etmək mümkün olmadı."
 
@@ -741,48 +746,48 @@ msgstr "Fərdi miqyas səviyyəsi"
 msgid "Zoom to Specified Level"
 msgstr "Göstərilən səviyyəyə miqyasla"
 
-#: src/widgets/image_window.rs:509
+#: src/widgets/image_window.rs:514
 msgid "Supported image formats"
 msgstr "Dəstəklənən şəkil formatları"
 
-#: src/widgets/image_window.rs:515
+#: src/widgets/image_window.rs:520
 msgid "All files"
 msgstr "Bütün fayllar"
 
-#: src/widgets/image_window.rs:522
+#: src/widgets/image_window.rs:527
 msgid "Open Image"
 msgstr "Şəkli aç"
 
-#: src/widgets/image_window.rs:614
+#: src/widgets/image_window.rs:619
 msgid "Image copied to clipboard"
 msgstr "Şəkil mübadilə buferinə kopyalandı"
 
-#: src/widgets/image_window.rs:635
+#: src/widgets/image_window.rs:640
 msgid "Image moved to trash"
 msgstr "Şəkil zibil qutusuna köçürüldü"
 
-#: src/widgets/image_window.rs:636
+#: src/widgets/image_window.rs:641
 msgid "Undo"
 msgstr "Qaytar"
 
-#: src/widgets/image_window.rs:666
+#: src/widgets/image_window.rs:671
 msgid "Failed to move image to trash"
 msgstr "Şəkli zibil qutusuna köçürmək mümkün olmadı"
 
-#: src/widgets/image_window.rs:690
+#: src/widgets/image_window.rs:695
 msgid "Permanently Delete Image?"
 msgstr "Şəkil həmişəlik silinsin?"
 
-#: src/widgets/image_window.rs:692
+#: src/widgets/image_window.rs:697
 #, rust-format
 msgid "After deleting the image “{}” it will be permanently lost."
 msgstr "“{}” şəklini sildikdən sonra o, həmişəlik itiriləcək."
 
-#: src/widgets/image_window.rs:701
+#: src/widgets/image_window.rs:706
 msgid "Delete"
 msgstr "Sil"
 
-#: src/widgets/image_window.rs:712
+#: src/widgets/image_window.rs:717
 msgid "Failed to delete image"
 msgstr "Şəkli silmək mümkün olmadı"
 
@@ -796,7 +801,7 @@ msgstr "_Aç…"
 
 #: src/widgets/image_window.ui:46
 msgid "_Help"
-msgstr "_Kömək"
+msgstr "_Yardım"
 
 #: src/widgets/image_window.ui:50
 msgid "_Keyboard Shortcuts"
@@ -952,72 +957,74 @@ msgstr "Sahəni _doldur"
 msgid "H_eight"
 msgstr "_Hündürlük"
 
-#: src/widgets/properties_view.rs:284
+#: src/widgets/properties_view.rs:293
 msgid "Unknown"
 msgstr "Naməlum"
 
-#. Translators: Concatenation of attributes like "transparent, grayscale"
-#: src/widgets/properties_view.rs:287
+#. Translators: Concatenation of attributes like "transparent,
+#. grayscale"
+#: src/widgets/properties_view.rs:297
 msgid ", "
 msgstr ", "
 
-#. Translators: Addition of image being transparent to format name
-#: src/widgets/properties_view.rs:293
+#. Translators: Addition of image being transparent to
+#. format name
+#: src/widgets/properties_view.rs:304
 msgid "transparent"
 msgstr "şəffaf"
 
 #. Translators: Addition of bit size to format name
-#: src/widgets/properties_view.rs:305
+#: src/widgets/properties_view.rs:316
 msgid "{}\\u{202F}bit"
 msgstr "{}\\u{202F}bit"
 
-#: src/widgets/properties_view.rs:323
+#: src/widgets/properties_view.rs:334
 msgid "{}\\u{202F}\\u{D7}\\u{202F}{}"
 msgstr "{}\\u{202F}\\u{D7}\\u{202F}{}"
 
 #. Translators: Shorthand for centimeter
-#: src/widgets/properties_view.rs:362
+#: src/widgets/properties_view.rs:373
 msgid " cm"
 msgstr " sm"
 
 #. Translators: Shorthand for inch
-#: src/widgets/properties_view.rs:366
+#: src/widgets/properties_view.rs:377
 msgid "″"
 msgstr "″"
 
 #. Translators: Shorthand for meter
-#: src/widgets/properties_view.rs:370
+#: src/widgets/properties_view.rs:381
 msgid " m"
 msgstr " m"
 
 #. Translators: Shorthand for millimeter
-#: src/widgets/properties_view.rs:374
+#: src/widgets/properties_view.rs:385
 msgid " mm"
 msgstr " mm"
 
 #. Translators: Shorthand for pica (unit)
-#: src/widgets/properties_view.rs:378
+#: src/widgets/properties_view.rs:389
 msgid " pc"
 msgstr " pc"
 
 #. Translators: Shorthand for pica (unit)
-#: src/widgets/properties_view.rs:382
+#: src/widgets/properties_view.rs:393
 msgid " pt"
 msgstr " pt"
 
-#: src/widgets/properties_view.rs:394
+#: src/widgets/properties_view.rs:405
 msgid "{}{}\\u{202F}\\u{D7}\\u{202F}{}{}"
 msgstr "{}{}\\u{202F}\\u{D7}\\u{202F}{}{}"
 
-#: src/widgets/properties_view.rs:411
+#: src/widgets/properties_view.rs:422
 msgid "{}\\u{202F}DPI"
 msgstr "{}\\u{202F}DPI"
 
-#: src/widgets/properties_view.rs:415
+#: src/widgets/properties_view.rs:426
 msgid "{}\\u{202F}DPI\\u{202F}\\u{D7}\\u{202F}{}\\u{202F}DPI"
 msgstr "{}\\u{202F}DPI\\u{202F}\\u{D7}\\u{202F}{}\\u{202F}DPI"
 
-#: src/widgets/properties_view.rs:443
+#: src/widgets/properties_view.rs:454
 msgid "Image Coordinates Copied"
 msgstr "Şəkil koordinatları kopyalandı"
 
@@ -1122,7 +1129,7 @@ msgstr "ICC profili"
 msgid "CICP"
 msgstr "CICP"
 
-#: src/widgets/window.rs:254
+#: src/widgets/window.rs:256
 msgid "Show Details"
 msgstr "Təfərrüatları göstər"
 
