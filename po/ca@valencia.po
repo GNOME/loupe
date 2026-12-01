@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: loupe gnome-51\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/loupe/-/issues\n"
 "POT-Creation-Date: 2026-11-20 13:21+0000\n"
-"PO-Revision-Date: 2026-12-01 12:04+0000\n"
+"PO-Revision-Date: 2026-12-01 12:09+0000\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Catalan (Valencian) <Catalan>\n"
 "Language: ca@valencia\n"
@@ -21,293 +21,298 @@ msgstr ""
 #: data/org.gnome.Loupe.metainfo.xml.in.in:6 src/about.rs:32
 #: src/widgets/image_window.rs:879
 msgid "Image Viewer"
-msgstr ""
+msgstr "Visualitzador d'imatges"
 
 #: data/org.gnome.Loupe.desktop.in.in:3
 #: data/org.gnome.Loupe.metainfo.xml.in.in:13
 msgid "View and edit images"
-msgstr ""
+msgstr "Visualitzeu i editeu imatges"
 
 #: data/org.gnome.Loupe.desktop.in.in:11
 msgid "Picture;Graphics;Loupe;"
-msgstr ""
+msgstr "Imatge;Gràfics;Loupe;"
 
 #: data/org.gnome.Loupe.gschema.xml.in:6
 msgid "Show the image properties sidebar"
-msgstr ""
+msgstr "Mostra la barra lateral amb les propietats de la imatge"
 
 #. developer_name tag deprecated with Appstream 1.0
 #: data/org.gnome.Loupe.metainfo.xml.in.in:8
 #: data/org.gnome.Loupe.metainfo.xml.in.in:10 src/about.rs:35
 msgid "The GNOME Project"
-msgstr ""
+msgstr "El projecte GNOME"
 
 #: data/org.gnome.Loupe.metainfo.xml.in.in:15
 msgid ""
 "Explore images, view their metadata, and make quick edits by cropping, "
 "rotating, or flipping them."
 msgstr ""
+"Exploreu les imatges, visualitzeu les seues metadades i realitzeu edicions "
+"ràpides escapçant-les, rotant-les o girant-les."
 
 #: data/org.gnome.Loupe.metainfo.xml.in.in:28
 msgid "Main Window"
-msgstr ""
+msgstr "Finestra principal"
 
 #: data/org.gnome.Loupe.metainfo.xml.in.in:32
 msgid "Crop Tool"
-msgstr ""
+msgstr "Eina Escapça"
 
 #: data/org.gnome.Loupe.metainfo.xml.in.in:36
 msgid "Image Properties Panel"
-msgstr ""
+msgstr "Plafó de propietats de la imatge"
 
 #: data/resources/shortcuts-dialog.ui:6
 msgctxt "shortcut window"
 msgid "General Shortcuts"
-msgstr ""
+msgstr "Dreceres generals"
 
 #: data/resources/shortcuts-dialog.ui:9
 msgctxt "shortcut window"
 msgid "Copy Image or Selected Text to Clipboard"
-msgstr ""
+msgstr "Copia la imatge o el text seleccionat al porta-retalls"
 
 #: data/resources/shortcuts-dialog.ui:15
 msgctxt "shortcut window"
 msgid "Move Image to Trash"
-msgstr ""
+msgstr "Mou la imatge a la paperera"
 
 #: data/resources/shortcuts-dialog.ui:21
 msgctxt "shortcut window"
 msgid "Permanently Delete Image"
-msgstr ""
+msgstr "Suprimeix permanentment la imatge"
 
 #: data/resources/shortcuts-dialog.ui:27
 msgctxt "shortcut window"
 msgid "Open Image with Other App"
-msgstr ""
+msgstr "Obri la imatge amb una altra aplicació"
 
 #: data/resources/shortcuts-dialog.ui:33
 msgctxt "shortcut window"
 msgid "Set as Background"
-msgstr ""
+msgstr "Estableix com a fons"
 
 #: data/resources/shortcuts-dialog.ui:39
 msgctxt "shortcut window"
 msgid "New Window"
-msgstr ""
+msgstr "Finestra nova"
 
 #: data/resources/shortcuts-dialog.ui:45
 msgctxt "shortcut window"
 msgid "Open Help"
-msgstr ""
+msgstr "Obri l'ajuda"
 
 #: data/resources/shortcuts-dialog.ui:51
 msgctxt "shortcut window"
 msgid "Show Keyboard Shortcuts"
-msgstr ""
+msgstr "Mostra les dreceres de teclat"
 
 #: data/resources/shortcuts-dialog.ui:57
 msgctxt "shortcut window"
 msgid "Close Window"
-msgstr ""
+msgstr "Tanca la finestra"
 
 #: data/resources/shortcuts-dialog.ui:63
 msgctxt "shortcut window"
 msgid "Quit"
-msgstr ""
+msgstr "Ix"
 
 #: data/resources/shortcuts-dialog.ui:71
 msgctxt "shortcut window"
 msgid "Navigate Images"
-msgstr ""
+msgstr "Navega per les imatges"
 
 #: data/resources/shortcuts-dialog.ui:75 data/resources/shortcuts-dialog.ui:89
 msgctxt "shortcut window"
 msgid "Next Image"
-msgstr ""
+msgstr "Imatge següent"
 
 #: data/resources/shortcuts-dialog.ui:82 data/resources/shortcuts-dialog.ui:96
 msgctxt "shortcut window"
 msgid "Previous Image"
-msgstr ""
+msgstr "Imatge anterior"
 
 #: data/resources/shortcuts-dialog.ui:102
 msgctxt "shortcut window"
 msgid "First Image"
-msgstr ""
+msgstr "Primera imatge"
 
 #: data/resources/shortcuts-dialog.ui:108
 msgctxt "shortcut window"
 msgid "Last Image"
-msgstr ""
+msgstr "Última imatge"
 
 #: data/resources/shortcuts-dialog.ui:116
 msgctxt "shortcut window"
 msgid "Rotate Image"
-msgstr ""
+msgstr "Gira la imatge"
 
 #: data/resources/shortcuts-dialog.ui:119
 #: data/resources/shortcuts-dialog.ui:253
 msgctxt "shortcut window"
 msgid "Rotate Clockwise"
-msgstr ""
+msgstr "Gira en sentit horari"
 
 #: data/resources/shortcuts-dialog.ui:125
 #: data/resources/shortcuts-dialog.ui:259
 msgctxt "shortcut window"
 msgid "Rotate Counterclockwise"
-msgstr ""
+msgstr "Gira en sentit antihorari"
 
 #: data/resources/shortcuts-dialog.ui:133
 msgctxt "shortcut window"
 msgid "Zoom Image"
-msgstr ""
+msgstr "Zoom de la imatge"
 
 #: data/resources/shortcuts-dialog.ui:136
 msgctxt "shortcut window"
 msgid "Zoom In"
-msgstr ""
+msgstr "Amplia"
 
 #: data/resources/shortcuts-dialog.ui:142
 msgctxt "shortcut window"
 msgid "Zoom Out"
-msgstr ""
+msgstr "Allunya"
 
 #: data/resources/shortcuts-dialog.ui:148
 msgctxt "shortcut window"
 msgid "Best Fit"
-msgstr ""
+msgstr "Millor ajust"
 
 #: data/resources/shortcuts-dialog.ui:154
 msgctxt "shortcut window"
 msgid "Original Scale"
-msgstr ""
+msgstr "Escala original"
 
 #: data/resources/shortcuts-dialog.ui:160
 msgctxt "shortcut window"
 msgid "200% Scale"
-msgstr ""
+msgstr "Escala del 200%"
 
 #: data/resources/shortcuts-dialog.ui:168
 msgctxt "shortcut window"
 msgid "Pan View"
-msgstr ""
+msgstr "Desplaçament dins de la imatge"
 
 #: data/resources/shortcuts-dialog.ui:171
 msgctxt "shortcut window"
 msgid "Pan Left"
-msgstr ""
+msgstr "Desplaça a l'esquerra"
 
 #: data/resources/shortcuts-dialog.ui:177
 msgctxt "shortcut window"
 msgid "Pan Right"
-msgstr ""
+msgstr "Desplaça a la dreta"
 
 #: data/resources/shortcuts-dialog.ui:183
 msgctxt "shortcut window"
 msgid "Pan Up"
-msgstr ""
+msgstr "Desplaça cap amunt"
 
 #: data/resources/shortcuts-dialog.ui:189
 msgctxt "shortcut window"
 msgid "Pan Down"
-msgstr ""
+msgstr "Desplaça cap avall"
 
 #: data/resources/shortcuts-dialog.ui:197
 msgctxt "shortcut window"
 msgid "View"
-msgstr ""
+msgstr "Vista"
 
 #: data/resources/shortcuts-dialog.ui:200
 msgctxt "shortcut window"
 msgid "Toggle Fullscreen"
-msgstr ""
+msgstr "Commuta la pantalla completa"
 
 #: data/resources/shortcuts-dialog.ui:206
 msgctxt "shortcut window"
 msgid "Leave Fullscreen"
-msgstr ""
+msgstr "Ix de la pantalla completa"
 
 #: data/resources/shortcuts-dialog.ui:212
 msgctxt "shortcut window"
 msgid "Toggle Image Properties"
-msgstr ""
+msgstr "Commuta les propietats de la imatge"
 
 #: data/resources/shortcuts-dialog.ui:218
 msgctxt "shortcut window"
 msgid "Show Main Menu"
-msgstr ""
+msgstr "Mostra el menú principal"
 
 #: data/resources/shortcuts-dialog.ui:226
 msgctxt "shortcut window"
 msgid "Editing"
-msgstr ""
+msgstr "Edició"
 
 #: data/resources/shortcuts-dialog.ui:229
 msgctxt "shortcut window"
 msgid "Open Editing View"
-msgstr ""
+msgstr "Obri la vista d'edició"
 
 #: data/resources/shortcuts-dialog.ui:235
 msgctxt "shortcut window"
 msgid "Replace Original"
-msgstr ""
+msgstr "Reemplaça l'original"
 
 #: data/resources/shortcuts-dialog.ui:241
 msgctxt "shortcut window"
 msgid "Save As"
-msgstr ""
+msgstr "Anomena i guarda"
 
 #: data/resources/shortcuts-dialog.ui:247
 msgctxt "shortcut window"
 msgid "Cancel"
-msgstr ""
+msgstr "Cancel·la"
 
 #: data/resources/shortcuts-dialog.ui:265
 msgctxt "shortcut window"
 msgid "Mirror Horizontally"
-msgstr ""
+msgstr "_Volteja horitzontalment"
 
 #: data/resources/shortcuts-dialog.ui:271
 msgctxt "shortcut window"
 msgid "Mirror Vertically"
-msgstr ""
+msgstr "_Volteja verticalment"
 
 #: data/resources/shortcuts-dialog.ui:277
 msgctxt "shortcut window"
 msgid "Apply Crop"
-msgstr ""
+msgstr "Aplica l'escapçat"
 
 #. Translators: Replace "translator-credits" with your names, one name per line
 #: src/about.rs:45
 msgid "translator-credits"
 msgstr ""
+"Jordi Mas i Hernàndez <jmas@softcatala.org>, 2023\n"
+"Victor Dargallo <victordargallo@disroot.org>, 2025\n"
+"Xavi Ivars <xavi.ivars@gmail.com>, 2026"
 
 #: src/about.rs:46
 msgid "Copyright © 2020–2024 Christopher Davis et al."
-msgstr ""
+msgstr "Copyright © 2020–2024 Christopher Davis i altres"
 
 #: src/file_model.rs:211
 msgid "Could not list other files in directory."
-msgstr ""
+msgstr "No s'han pogut llistar altres fitxers al directori."
 
 #. Translators: Display of the f-number <https://en.wikipedia.org/wiki/F-number>. {} will be replaced with the number
 #: src/metadata.rs:270
 msgid "\\u{192}\\u{2215}{}"
-msgstr ""
+msgstr "\\u{192}\\u{2215}{}"
 
 #. Translators: Fractional exposure time (photography) in seconds
 #: src/metadata.rs:283
 msgid "1\\u{2215}{}\\u{202F}s"
-msgstr ""
+msgstr "1\\u{2215}{}\\u{202F}s"
 
 #. Translators: Exposure time (photography) in seconds
 #: src/metadata.rs:291
 msgid "{}\\u{202F}s"
-msgstr ""
+msgstr "{}\\u{202F}s"
 
 #: src/metadata.rs:305
 msgid "{}\\u{202F}mm"
-msgstr ""
+msgstr "{}\\u{202F}mm"
 
 #. Translators: short for "north" in GPS coordinate
 #: src/metadata.rs:395
@@ -331,44 +336,44 @@ msgstr "O"
 
 #: src/metadata.rs:492
 msgid "DCI P3"
-msgstr ""
+msgstr "DCI P3"
 
 #: src/metadata.rs:493
 msgid "Display P3"
-msgstr ""
+msgstr "Mostra P3"
 
 #: src/metadata.rs:494
 msgid "Rec.2020"
-msgstr ""
+msgstr "Rec.2020"
 
 #: src/metadata.rs:495
 msgid "sRGB"
-msgstr ""
+msgstr "sRGB"
 
 #: src/metadata.rs:496 src/metadata.rs:504
 msgid "Unspecified"
-msgstr ""
+msgstr "No especificat"
 
 #: src/metadata.rs:497 src/metadata.rs:506 src/metadata.rs:516
 #, rust-format
 msgid "Unknown ({})"
-msgstr ""
+msgstr "Desconegut ({})"
 
 #: src/metadata.rs:503
 msgid "ICtCp"
-msgstr ""
+msgstr "PC"
 
 #: src/metadata.rs:512
 msgid "DCI"
-msgstr ""
+msgstr "DCI"
 
 #: src/metadata.rs:513
 msgid "PQ"
-msgstr ""
+msgstr "PQ"
 
 #: src/metadata.rs:514
 msgid "Gamma 2.4"
-msgstr ""
+msgstr "Gamma 2.4"
 
 #. / Returns localized date + time format
 #. Translators: This is the date and time format we use in metadata output etc.
@@ -377,216 +382,220 @@ msgstr ""
 #. use.
 #: src/util.rs:39
 msgid "%x %X"
-msgstr ""
+msgstr "%x %X"
 
 #: src/util.rs:182
 msgid "Failed to restore image from trash"
-msgstr ""
+msgstr "No s'ha pogut restaurar la imatge de la paperera"
 
 #: src/widgets/drag_overlay.ui:15
 msgid "Drop Image to View"
-msgstr ""
+msgstr "Deixeu anar la imatge per visualitzar-la"
 
 #: src/widgets/edit/crop.rs:363
 msgid "Failed to Edit Image"
-msgstr ""
+msgstr "No s'ha pogut editar la imatge"
 
 #: src/widgets/edit/crop.ui:6
 msgid "Free"
-msgstr ""
+msgstr "Lliure"
 
 #: src/widgets/edit/crop.ui:11
 msgid "Original"
-msgstr ""
+msgstr "Original"
 
 #: src/widgets/edit/crop.ui:16
 msgid "Square"
-msgstr ""
+msgstr "Quadrat"
 
 #: src/widgets/edit/crop.ui:21
 msgid "5:4"
-msgstr ""
+msgstr "5:4"
 
 #: src/widgets/edit/crop.ui:26
 msgid "4:3"
-msgstr ""
+msgstr "4:3"
 
 #: src/widgets/edit/crop.ui:31
 msgid "3:2"
-msgstr ""
+msgstr "3:2"
 
 #: src/widgets/edit/crop.ui:36
 msgid "16:9"
-msgstr ""
+msgstr "16:9"
 
 #: src/widgets/edit/crop.ui:77 src/widgets/edit/crop.ui:364
 msgid "Aspect Ratio"
-msgstr ""
+msgstr "Relació d'aspecte"
 
 #: src/widgets/edit/crop.ui:91
 msgid "_Free"
-msgstr ""
+msgstr "_Lliure"
 
 #: src/widgets/edit/crop.ui:109
 msgid "_Original"
-msgstr ""
+msgstr "_Original"
 
 #: src/widgets/edit/crop.ui:127
 msgid "_Square"
-msgstr ""
+msgstr "_Quadrat"
 
 #: src/widgets/edit/crop.ui:145
 msgid "_5:4"
-msgstr ""
+msgstr "_5:4"
 
 #: src/widgets/edit/crop.ui:166
 msgid "_4:3"
-msgstr ""
+msgstr "_4:3"
 
 #: src/widgets/edit/crop.ui:187
 msgid "_3:2"
-msgstr ""
+msgstr "_3:2"
 
 #: src/widgets/edit/crop.ui:208
 msgid "_16:9"
-msgstr ""
+msgstr "_16:9"
 
 #: src/widgets/edit/crop.ui:231 src/widgets/edit/crop.ui:377
 msgid "Orientation Landscape"
-msgstr ""
+msgstr "_Orientació horitzontal"
 
 #: src/widgets/edit/crop.ui:240 src/widgets/edit/crop.ui:389
 msgid "Orientation Portrait"
-msgstr ""
+msgstr "_Orientació vertical"
 
 #: src/widgets/edit/crop.ui:252 src/widgets/image_page.ui:15
 #: src/widgets/image_window.ui:25
 msgid "Rotate"
-msgstr ""
+msgstr "Gira"
 
 #: src/widgets/edit/crop.ui:261 src/widgets/edit/crop.ui:407
 msgid "Rotate Counter Clockwise"
-msgstr ""
+msgstr "Gira en sentit antihorari"
 
 #: src/widgets/edit/crop.ui:268
 msgid "Rotate Clockwise"
-msgstr ""
+msgstr "Gira en sentit horari"
 
 #: src/widgets/edit/crop.ui:278
 msgid "Flip"
-msgstr ""
+msgstr "Volteja"
 
 #: src/widgets/edit/crop.ui:287 src/widgets/edit/crop.ui:415
 msgid "Mirror Horizontally"
-msgstr ""
+msgstr "_Volteja horitzontalment"
 
 #: src/widgets/edit/crop.ui:294
 msgid "Mirror Vertically"
-msgstr ""
+msgstr "_Volteja verticalment"
 
 #: src/widgets/edit/crop.ui:306 src/widgets/edit/crop.ui:429
 msgid "_Reset"
-msgstr ""
+msgstr "_Restableix"
 
 #: src/widgets/edit/crop.ui:307 src/widgets/edit/crop.ui:431
 msgid "Undo Changes in this View"
-msgstr ""
+msgstr "Desfés els canvis en aquesta vista"
 
 #: src/widgets/edit/crop_selection.ui:46
 msgid "Crop Selection"
-msgstr ""
+msgstr "Retalla la selecció"
 
 #. Translators: Filename suffix, {} is replaced by a number
 #: src/widgets/edit_window.rs:207
 #, rust-format
 msgid " (Edited)"
 msgid_plural " (Edited {})"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] " (editat)"
+msgstr[1] " (editats {})"
 
 #: src/widgets/edit_window.rs:292
 msgid "Moving Original to Trash"
-msgstr ""
+msgstr "S'està movent l'original a la paperera"
 
 #: src/widgets/edit_window.rs:306 src/widgets/edit_window.rs:335
 msgid "Failed to save image."
-msgstr ""
+msgstr "No s'ha pogut guardar la imatge."
 
 #: src/widgets/edit_window.rs:315
 msgid "Finalizing Save Operation"
-msgstr ""
+msgstr "Finalitzant l'operació de desament"
 
 #: src/widgets/edit_window.rs:367
 msgid "Editing Image"
-msgstr ""
+msgstr "S'està editant la imatge"
 
 #: src/widgets/edit_window.rs:384
 msgid "Failed to edit image."
-msgstr ""
+msgstr "No s'ha pogut editar la imatge."
 
 #: src/widgets/edit_window.rs:391
 msgid "Saving Image"
-msgstr ""
+msgstr "S'està guardant la imatge"
 
 #: src/widgets/edit_window.rs:410
 msgid "Failed to Save Image"
-msgstr ""
+msgstr "No s'ha pogut guardar la imatge"
 
 #: src/widgets/edit_window.rs:526
 msgid "Save Changes?"
-msgstr ""
+msgstr "Voleu guardar els canvis?"
 
 #: src/widgets/edit_window.rs:528
 msgid ""
 "There are unsaved image editing changes. Closing without saving will "
 "permanently lose these modifications."
 msgstr ""
+"Hi ha canvis d'edició d'imatges sense guardar. Tancar sense guardar perdrà "
+"permanentment aquestes modificacions."
 
 #: src/widgets/edit_window.rs:532 src/widgets/image_window.rs:700
 msgid "Cancel"
-msgstr ""
+msgstr "Cancel·la"
 
 #: src/widgets/edit_window.rs:533
 msgid "Discard"
-msgstr ""
+msgstr "Descarta"
 
 #: src/widgets/edit_window.rs:534
 msgid "Save"
-msgstr ""
+msgstr "Guarda"
 
 #: src/widgets/edit_window.ui:64
 msgid "_Cancel"
-msgstr ""
+msgstr "_Cancel·la"
 
 #: src/widgets/edit_window.ui:71
 msgid "_Save"
-msgstr ""
+msgstr "Guar_da"
 
 #: src/widgets/edit_window.ui:92
 msgid "_Save As…"
-msgstr ""
+msgstr "_Anomena i guarda…"
 
 #: src/widgets/edit_window.ui:100
 msgid "Keep original and create a new file"
-msgstr ""
+msgstr "Mantén l'original i crea un fitxer nou"
 
 #: src/widgets/edit_window.ui:120
 msgid "_Replace Original"
-msgstr ""
+msgstr "_Reemplaça l'original"
 
 #: src/widgets/edit_window.ui:128
 msgid "Original image will be moved to the trash"
-msgstr ""
+msgstr "La imatge original es mourà a la paperera"
 
 #: src/widgets/error_details.rs:80
 msgid ""
 "The following error occurred. If you think this is an issue with the "
 "program, please include this information when you report the error."
 msgstr ""
+"S'ha produït el següent error. Si creieu que això és un problema amb el "
+"programa, incloeu aquesta informació quan informeu de l'error."
 
 #: src/widgets/error_details.ui:4
 msgid "Error Details"
-msgstr ""
+msgstr "Detalls de l'error"
 
 #: src/widgets/error_details.ui:19
 msgid ""
@@ -594,18 +603,21 @@ msgid ""
 "image. Please include this information when you report an error. If "
 "possible, please also provide the image that causes the issue."
 msgstr ""
+"El carregador d'imatges ha informat del següent quan s'intenta carregar la "
+"imatge. Incloeu aquesta informació quan informeu de l'error. Si és possible, "
+"proporcioneu també la imatge que causa el problema."
 
 #: src/widgets/error_details.ui:24
 msgid "Error Message"
-msgstr ""
+msgstr "Missatge d'error"
 
 #: src/widgets/error_details.ui:28
 msgid "Copy Error Message"
-msgstr ""
+msgstr "Copia el missatge d'error"
 
 #: src/widgets/error_details.ui:68
 msgid "Report _Issue"
-msgstr ""
+msgstr "_Informa d'un problema"
 
 #: src/widgets/image_page.rs:225
 #, rust-format
@@ -613,350 +625,353 @@ msgid ""
 "No image loaders available. Maybe the “glycin-loaders” package with "
 "compatibility version “{}” is not installed."
 msgstr ""
+"No hi ha carregadors d'imatges disponibles. Potser el paquet «glycin-loaders"
+"» amb la versió de compatibilitat «{}» no està instal·lat."
 
 #: src/widgets/image_page.rs:243
 #, rust-format
 msgid "The image format “{} ({})” is known but not installed."
-msgstr ""
+msgstr "El format d'imatge «{} ({})» és conegut, però no es troba instal·lat."
 
 #: src/widgets/image_page.rs:251
 #, rust-format
 msgid "Unknown image format “{} ({}).”"
-msgstr ""
+msgstr "Format d'imatge desconegut «{} ({})»."
 
 #: src/widgets/image_page.rs:260
 msgid "There is not enough free memory available to load this image."
-msgstr ""
+msgstr "No hi ha prou memòria disponible per carregar aquesta imatge."
 
 #: src/widgets/image_page.rs:267
 #, rust-format
 msgid "Failed to load image file: {}"
-msgstr ""
+msgstr "No s'ha pogut carregar el fitxer d'imatge: {}"
 
 #: src/widgets/image_page.rs:272
 msgid "Either the image file is corrupted or it contains unsupported elements."
 msgstr ""
+"El fitxer amb la imatge o bé està corromput o bé conté elements no suportats."
 
 #: src/widgets/image_page.ui:6 src/widgets/image_window.ui:16
 msgid "_Open With…"
-msgstr ""
+msgstr "_Obri amb…"
 
 #: src/widgets/image_page.ui:10 src/widgets/image_window.ui:20
 msgid "_Print…"
-msgstr ""
+msgstr "_Imprimeix…"
 
 #: src/widgets/image_page.ui:26 src/widgets/image_window.ui:36
 msgid "_Set as Background…"
-msgstr ""
+msgstr "_Estableix com a fons…"
 
 #: src/widgets/image_page.ui:30 src/widgets/image_window.ui:40
 msgid "_Delete"
-msgstr ""
+msgstr "_Suprimeix"
 
 #: src/widgets/image_page.ui:34
 msgid "_Copy"
-msgstr ""
+msgstr "_Copia"
 
 #: src/widgets/image_page.ui:63
 msgid "Could not Load Image"
-msgstr ""
+msgstr "No s'ha pogut carregar la imatge"
 
 #: src/widgets/image_page.ui:71
 msgid "More _Information"
-msgstr ""
+msgstr "Més _informació"
 
 #: src/widgets/image_page.ui:81
 msgid "_Reload"
-msgstr ""
+msgstr "_Recarrega"
 
 #: src/widgets/image_page.ui:123 src/widgets/image_window.ui:101
 msgid "Rotate Left"
-msgstr ""
+msgstr "Gira a l'esquerra"
 
 #: src/widgets/image_page.ui:133 src/widgets/image_window.ui:111
 msgid "Rotate Right"
-msgstr ""
+msgstr "Gira cap a la dreta"
 
 #. Translators: This is a toast notification, informing the user that
 #. an image has been set as background.
 #: src/widgets/image_view.rs:870
 msgid "Set as background."
-msgstr ""
+msgstr "Estableix com a fons."
 
 #: src/widgets/image_view.rs:876
 msgid "Could not set background."
-msgstr ""
+msgstr "No s'ha pogut establir el fons."
 
 #: src/widgets/image_view.ui:26
 msgid "Previous Image"
-msgstr ""
+msgstr "Imatge anterior"
 
 #: src/widgets/image_view.ui:36
 msgid "Next Image"
-msgstr ""
+msgstr "Imatge següent"
 
 #: src/widgets/image_view.ui:66
 msgid "Zoom Out"
-msgstr ""
+msgstr "Allunya"
 
 #: src/widgets/image_view.ui:77
 msgid "Zoom In"
-msgstr ""
+msgstr "Amplia"
 
 #: src/widgets/image_view.ui:92
 msgid "Toggle Zoom"
-msgstr ""
+msgstr "Commuta el zoom"
 
 #: src/widgets/image_view.ui:100
 msgid "Zoom to Specific Level"
-msgstr ""
+msgstr "Amplia a un nivell específic"
 
 #: src/widgets/image_view.ui:229
 msgid "Custom Zoom Level"
-msgstr ""
+msgstr "Nivell d'ampliació personalitzat"
 
 #: src/widgets/image_view.ui:235
 msgid "Zoom to Specified Level"
-msgstr ""
+msgstr "Amplia a un nivell especificat"
 
 #: src/widgets/image_window.rs:509
 msgid "Supported image formats"
-msgstr ""
+msgstr "Formats d'imatge admesos"
 
 #: src/widgets/image_window.rs:515
 msgid "All files"
-msgstr ""
+msgstr "Tots els fitxers"
 
 #: src/widgets/image_window.rs:522
 msgid "Open Image"
-msgstr ""
+msgstr "Obri una imatge"
 
 #: src/widgets/image_window.rs:614
 msgid "Image copied to clipboard"
-msgstr ""
+msgstr "Imatge copiada al porta-retalls"
 
 #: src/widgets/image_window.rs:635
 msgid "Image moved to trash"
-msgstr ""
+msgstr "S'ha mogut la imatge a la paperera"
 
 #: src/widgets/image_window.rs:636
 msgid "Undo"
-msgstr ""
+msgstr "Desfés"
 
 #: src/widgets/image_window.rs:666
 msgid "Failed to move image to trash"
-msgstr ""
+msgstr "No s'ha pogut moure la imatge a la paperera"
 
 #: src/widgets/image_window.rs:690
 msgid "Permanently Delete Image?"
-msgstr ""
+msgstr "Voleu suprimir permanentment la imatge?"
 
 #: src/widgets/image_window.rs:692
 #, rust-format
 msgid "After deleting the image “{}” it will be permanently lost."
-msgstr ""
+msgstr "La imatge «{}» es perdrà permanentment un colp siga suprimida."
 
 #: src/widgets/image_window.rs:701
 msgid "Delete"
-msgstr ""
+msgstr "Suprimeix"
 
 #: src/widgets/image_window.rs:712
 msgid "Failed to delete image"
-msgstr ""
+msgstr "No s'ha pogut suprimir la imatge"
 
 #: src/widgets/image_window.ui:6
 msgid "_New Window"
-msgstr ""
+msgstr "_Finestra nova"
 
 #: src/widgets/image_window.ui:10
 msgid "_Open…"
-msgstr ""
+msgstr "_Obri…"
 
 #: src/widgets/image_window.ui:46
 msgid "_Help"
-msgstr ""
+msgstr "_Ajuda"
 
 #: src/widgets/image_window.ui:50
 msgid "_Keyboard Shortcuts"
-msgstr ""
+msgstr "_Dreceres de teclat"
 
 #: src/widgets/image_window.ui:54
 msgid "_About Image Viewer"
-msgstr ""
+msgstr "_Quant al Visualitzador d'imatges"
 
 #: src/widgets/image_window.ui:87
 msgid "Toggle Fullscreen"
-msgstr ""
+msgstr "Commuta la pantalla completa"
 
 #: src/widgets/image_window.ui:93
 msgid "Main Menu"
-msgstr ""
+msgstr "Menú principal"
 
 #: src/widgets/image_window.ui:125
 msgid "Image Properties"
-msgstr ""
+msgstr "Propietats de la imatge"
 
 #: src/widgets/image_window.ui:132
 msgid "Edit Image"
-msgstr ""
+msgstr "Edita la imatge"
 
 #: src/widgets/image_window.ui:220
 msgid "View and Edit Images"
-msgstr ""
+msgstr "Visualitza i edita les imatges"
 
 #: src/widgets/image_window.ui:221
 msgid "Drag and drop images here"
-msgstr ""
+msgstr "Arrossegueu i deixeu anar les imatges ací"
 
 #: src/widgets/image_window.ui:225
 msgid "_Open Files…"
-msgstr ""
+msgstr "_Obri fitxers…"
 
 #: src/widgets/print.rs:109
 msgid "Top"
-msgstr ""
+msgstr "A dalt"
 
 #: src/widgets/print.rs:110
 msgid "Center"
-msgstr ""
+msgstr "Centre"
 
 #: src/widgets/print.rs:111
 msgid "Bottom"
-msgstr ""
+msgstr "Inferior"
 
 #: src/widgets/print.rs:112
 msgid "Left"
-msgstr ""
+msgstr "Esquerra"
 
 #: src/widgets/print.rs:113
 msgid "Right"
-msgstr ""
+msgstr "Dreta"
 
 #. Translators: Shorthand for centimeter
 #: src/widgets/print.rs:149
 msgid "cm"
-msgstr ""
+msgstr "cm"
 
 #. Translators: Shorthand for inch
 #: src/widgets/print.rs:151
 msgid "in"
-msgstr ""
+msgstr "in"
 
 #. Translators: Shorthand for pixel
 #: src/widgets/print.rs:153
 msgid "px"
-msgstr ""
+msgstr "px"
 
 #. Translators: {} is a placeholder for the filename
 #: src/widgets/print.rs:365
 #, rust-format
 msgid "Print “{}”"
-msgstr ""
+msgstr "_Imprimeix «{}»"
 
 #: src/widgets/print.rs:472
 msgid "Continue…"
-msgstr ""
+msgstr "Continua…"
 
 #: src/widgets/print.rs:473
 msgid "Print Image"
-msgstr ""
+msgstr "Imprimeix la imatge"
 
 #: src/widgets/print.rs:784
 msgid "_Scale"
-msgstr ""
+msgstr "E_scala"
 
 #: src/widgets/print.rs:787
 msgid "_Width"
-msgstr ""
+msgstr "_Amplària"
 
 #. Translators: Go back to previous page
 #: src/widgets/print.ui:29
 msgid "_Back"
-msgstr ""
+msgstr "A_rrere"
 
 #: src/widgets/print.ui:37
 msgid "_Print"
-msgstr ""
+msgstr "Im_primeix"
 
 #: src/widgets/print.ui:56
 msgid "Layout"
-msgstr ""
+msgstr "Disposició"
 
 #: src/widgets/print.ui:59
 msgid "_Orientation"
-msgstr ""
+msgstr "_Orientació"
 
 #: src/widgets/print.ui:72
 msgid "Portrait Page Orientation"
-msgstr ""
+msgstr "Orientació de la pàgina vertical"
 
 #: src/widgets/print.ui:80
 msgid "Landscape Page Orientation"
-msgstr ""
+msgstr "Orientació horitzontal de la pàgina"
 
 #: src/widgets/print.ui:89
 msgid "_Alignment"
-msgstr ""
+msgstr "_Alineació"
 
 #: src/widgets/print.ui:108
 msgid "Margins"
-msgstr ""
+msgstr "Marges"
 
 #: src/widgets/print.ui:111
 msgid "Margin Units"
-msgstr ""
+msgstr "Unitats del marge"
 
 #: src/widgets/print.ui:128
 msgid "_Horizontal"
-msgstr ""
+msgstr "_Horitzontal"
 
 #: src/widgets/print.ui:134
 msgid "_Vertical"
-msgstr ""
+msgstr "_Vertical"
 
 #: src/widgets/print.ui:142 src/widgets/properties_view.ui:56
 msgid "Image Size"
-msgstr ""
+msgstr "Mida de la imatge"
 
 #: src/widgets/print.ui:145
 msgid "Image Size Units"
-msgstr ""
+msgstr "Unitats de mida de la imatge"
 
 #: src/widgets/print.ui:163
 msgid "_Fill Space"
-msgstr ""
+msgstr "_Ompli l'espai"
 
 #: src/widgets/print.ui:174
 msgid "H_eight"
-msgstr ""
+msgstr "_Alçària"
 
 #: src/widgets/properties_view.rs:292
 msgid "Unknown"
-msgstr ""
+msgstr "Desconegut"
 
 #. Translators: Addition of image being transparent to format name
 #: src/widgets/properties_view.rs:296
 msgid ", transparent"
-msgstr ""
+msgstr ", transparent"
 
 #. Translators: Addition of image being grayscale to format name
 #: src/widgets/properties_view.rs:301
 msgid ", grayscale"
-msgstr ""
+msgstr ", escala de grisos"
 
 #. Translators: Addition of bit size to format name
 #: src/widgets/properties_view.rs:306
 msgid ", {}\\u{202F}bit"
-msgstr ""
+msgstr ",{}\\u{202F}bit"
 
 #: src/widgets/properties_view.rs:323
 msgid "{}\\u{202F}\\u{D7}\\u{202F}{}"
-msgstr ""
+msgstr "{}\\u{202F}\\u{D7}\\u{202F}{}"
 
 #. Translators: Shorthand for centimeter
 #: src/widgets/properties_view.rs:362
 msgid " cm"
-msgstr ""
+msgstr " cm"
 
 #. Translators: Shorthand for inch
 #: src/widgets/properties_view.rs:366
@@ -971,135 +986,135 @@ msgstr " m"
 #. Translators: Shorthand for millimeter
 #: src/widgets/properties_view.rs:374
 msgid " mm"
-msgstr ""
+msgstr " mm"
 
 #. Translators: Shorthand for pica (unit)
 #: src/widgets/properties_view.rs:378
 msgid " pc"
-msgstr ""
+msgstr " pc"
 
 #. Translators: Shorthand for pica (unit)
 #: src/widgets/properties_view.rs:382
 msgid " pt"
-msgstr ""
+msgstr " pt"
 
 #: src/widgets/properties_view.rs:394
 msgid "{}{}\\u{202F}\\u{D7}\\u{202F}{}{}"
-msgstr ""
+msgstr "{}{}\\u{202F}\\u{D7}\\u{202F}{}{}"
 
 #: src/widgets/properties_view.rs:411
 msgid "{}\\u{202F}DPI"
-msgstr ""
+msgstr "{}\\u{202F}PPP"
 
 #: src/widgets/properties_view.rs:415
 msgid "{}\\u{202F}DPI\\u{202F}\\u{D7}\\u{202F}{}\\u{202F}DPI"
-msgstr ""
+msgstr "{}\\u{202F}PPP\\u{202F}\\u{D7}\\u{202F}{}\\u{202F}PPP"
 
 #: src/widgets/properties_view.rs:443
 msgid "Image Coordinates Copied"
-msgstr ""
+msgstr "S'han copiat les coordenades de la imatge"
 
 #: src/widgets/properties_view.ui:20
 msgid "Folder"
-msgstr ""
+msgstr "Carpeta"
 
 #: src/widgets/properties_view.ui:28
 msgid "Open Containing Folder"
-msgstr ""
+msgstr "Obri la carpeta contenidora"
 
 #: src/widgets/properties_view.ui:41
 msgid "URI"
-msgstr ""
+msgstr "URI"
 
 #: src/widgets/properties_view.ui:66
 msgid "Physical Size"
-msgstr ""
+msgstr "Mida física"
 
 #: src/widgets/properties_view.ui:76
 msgid "Resolution"
-msgstr ""
+msgstr "Resolució"
 
 #: src/widgets/properties_view.ui:86
 msgid "Image Format"
-msgstr ""
+msgstr "Format de la imatge"
 
 #: src/widgets/properties_view.ui:96
 msgid "File Size"
-msgstr ""
+msgstr "Mida del fitxer"
 
 #: src/widgets/properties_view.ui:110
 msgid "File Created"
-msgstr ""
+msgstr "Fitxer creat"
 
 #: src/widgets/properties_view.ui:120
 msgid "File Modified"
-msgstr ""
+msgstr "Fitxer modificat"
 
 #. Translators: This is a label for GPS coordinates
 #: src/widgets/properties_view.ui:134
 msgid "Location"
-msgstr ""
+msgstr "Ubicació"
 
 #: src/widgets/properties_view.ui:145
 msgid "Copy Coordinates"
-msgstr ""
+msgstr "Copia les coordenades"
 
 #: src/widgets/properties_view.ui:156
 msgid "Open Location"
-msgstr ""
+msgstr "Obri la ubicació"
 
 #: src/widgets/properties_view.ui:169
 msgid "Originally Created"
-msgstr ""
+msgstr "Creat originalment"
 
 #: src/widgets/properties_view.ui:179
 msgid "Creator"
-msgstr ""
+msgstr "Creador"
 
 #: src/widgets/properties_view.ui:189
 msgid "Copyright"
-msgstr ""
+msgstr "Copyright"
 
 #: src/widgets/properties_view.ui:199
 msgid "Comment"
-msgstr ""
+msgstr "Comentari"
 
 #: src/widgets/properties_view.ui:209
 msgid "Aperture"
-msgstr ""
+msgstr "Obertura"
 
 #: src/widgets/properties_view.ui:219
 msgid "Exposure"
-msgstr ""
+msgstr "Exposició"
 
 #: src/widgets/properties_view.ui:229
 msgid "ISO"
-msgstr ""
+msgstr "ISO"
 
 #: src/widgets/properties_view.ui:239
 msgid "Focal Length"
-msgstr ""
+msgstr "Longitud focal"
 
 #: src/widgets/properties_view.ui:249
 msgid "Maker, Model"
-msgstr ""
+msgstr "Fabricant, model"
 
 #: src/widgets/properties_view.ui:259
 msgid "Lens"
-msgstr ""
+msgstr "Lent"
 
 #: src/widgets/properties_view.ui:269
 msgid "Software"
-msgstr ""
+msgstr "Programari"
 
 #: src/widgets/properties_view.ui:279
 msgid "ICC Profile"
-msgstr ""
+msgstr "Perfil ICC"
 
 #: src/widgets/properties_view.ui:289
 msgid "CICP"
-msgstr ""
+msgstr "CICP"
 
 #: src/widgets/window.rs:254
 msgid "Show Details"
-msgstr ""
+msgstr "Mostra els detalls"
