@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: loupe gnome-51\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/loupe/-/issues\n"
 "POT-Creation-Date: 2026-11-20 13:21+0000\n"
-"PO-Revision-Date: 2026-12-01 12:09+0000\n"
+"PO-Revision-Date: 2026-12-03 18:33+0000\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Catalan (Valencian) <Catalan>\n"
 "Language: ca@valencia\n"
@@ -495,7 +495,7 @@ msgstr "_Restableix"
 
 #: src/widgets/edit/crop.ui:307 src/widgets/edit/crop.ui:431
 msgid "Undo Changes in this View"
-msgstr "Desfés els canvis en aquesta vista"
+msgstr "Desfés els canvis en esta vista"
 
 #: src/widgets/edit/crop_selection.ui:46
 msgid "Crop Selection"
@@ -547,7 +547,7 @@ msgid ""
 "permanently lose these modifications."
 msgstr ""
 "Hi ha canvis d'edició d'imatges sense guardar. Tancar sense guardar perdrà "
-"permanentment aquestes modificacions."
+"permanentment estes modificacions."
 
 #: src/widgets/edit_window.rs:532 src/widgets/image_window.rs:700
 msgid "Cancel"
@@ -591,7 +591,7 @@ msgid ""
 "program, please include this information when you report the error."
 msgstr ""
 "S'ha produït el següent error. Si creieu que això és un problema amb el "
-"programa, incloeu aquesta informació quan informeu de l'error."
+"programa, incloeu esta informació quan informeu de l'error."
 
 #: src/widgets/error_details.ui:4
 msgid "Error Details"
@@ -604,7 +604,7 @@ msgid ""
 "possible, please also provide the image that causes the issue."
 msgstr ""
 "El carregador d'imatges ha informat del següent quan s'intenta carregar la "
-"imatge. Incloeu aquesta informació quan informeu de l'error. Si és possible, "
+"imatge. Incloeu esta informació quan informeu de l'error. Si és possible, "
 "proporcioneu també la imatge que causa el problema."
 
 #: src/widgets/error_details.ui:24
@@ -625,8 +625,8 @@ msgid ""
 "No image loaders available. Maybe the “glycin-loaders” package with "
 "compatibility version “{}” is not installed."
 msgstr ""
-"No hi ha carregadors d'imatges disponibles. Potser el paquet «glycin-loaders"
-"» amb la versió de compatibilitat «{}» no està instal·lat."
+"No hi ha carregadors d'imatges disponibles. Potser el paquet «glycin-"
+"loaders» amb la versió de compatibilitat «{}» no està instal·lat."
 
 #: src/widgets/image_page.rs:243
 #, rust-format
@@ -640,7 +640,7 @@ msgstr "Format d'imatge desconegut «{} ({})»."
 
 #: src/widgets/image_page.rs:260
 msgid "There is not enough free memory available to load this image."
-msgstr "No hi ha prou memòria disponible per carregar aquesta imatge."
+msgstr "No hi ha prou memòria disponible per carregar esta imatge."
 
 #: src/widgets/image_page.rs:267
 #, rust-format
