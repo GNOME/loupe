@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: loupe main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/loupe/-/issues\n"
-"POT-Creation-Date: 2026-04-27 11:32+0000\n"
-"PO-Revision-Date: 2026-04-29 18:59+0200\n"
+"POT-Creation-Date: 2026-11-20 13:20+0000\n"
+"PO-Revision-Date: 2026-08-28 07:19+0200\n"
 "Last-Translator: Dušan Kazik <prescott66@gmail.com>\n"
 "Language-Team: Slovak <->\n"
 "Language: sk\n"
@@ -16,11 +16,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 1 : (n>=2 && n<=4) ? 2 : 0;\n"
-"X-Generator: Poedit 3.6\n"
+"X-Generator: Poedit 3.9\n"
 
 #: data/org.gnome.Loupe.desktop.in.in:2
 #: data/org.gnome.Loupe.metainfo.xml.in.in:6 src/about.rs:32
-#: src/widgets/image_window.rs:880
+#: src/widgets/image_window.rs:884
 msgid "Image Viewer"
 msgstr "Prehliadač obrázkov"
 
@@ -35,10 +35,11 @@ msgstr "obrázok;grafika;Loupe;"
 
 #: data/org.gnome.Loupe.gschema.xml.in:6
 msgid "Show the image properties sidebar"
-msgstr "Zobraziť bočný panela s vlastnosťami obrázka"
+msgstr "Zobraziť bočný panel s vlastnosťami obrázka"
 
 #. developer_name tag deprecated with Appstream 1.0
-#: data/org.gnome.Loupe.metainfo.xml.in.in:8 src/about.rs:35
+#: data/org.gnome.Loupe.metainfo.xml.in.in:8
+#: data/org.gnome.Loupe.metainfo.xml.in.in:10 src/about.rs:35
 msgid "The GNOME Project"
 msgstr "Projekt GNOME"
 
@@ -50,6 +51,18 @@ msgstr ""
 "Preskúmajte obrázky, prezerajte ich metadáta a vykonajte rýchle úpravy ich "
 "orezaním, otočením alebo preklopením."
 
+#: data/org.gnome.Loupe.metainfo.xml.in.in:28
+msgid "Main Window"
+msgstr "Hlavné okno"
+
+#: data/org.gnome.Loupe.metainfo.xml.in.in:32
+msgid "Crop Tool"
+msgstr "Nástroj na orezanie"
+
+#: data/org.gnome.Loupe.metainfo.xml.in.in:36
+msgid "Image Properties Panel"
+msgstr "Panel vlastností obrázka"
+
 #: data/resources/shortcuts-dialog.ui:6
 msgctxt "shortcut window"
 msgid "General Shortcuts"
@@ -58,7 +71,7 @@ msgstr "Všeobecné skratky"
 #: data/resources/shortcuts-dialog.ui:9
 msgctxt "shortcut window"
 msgid "Copy Image or Selected Text to Clipboard"
-msgstr "Kopírovať obrázok alebo vybraný textu do schránky"
+msgstr "Kopírovať obrázok alebo vybraný text do schránky"
 
 #: data/resources/shortcuts-dialog.ui:15
 msgctxt "shortcut window"
@@ -88,7 +101,7 @@ msgstr "Nové okno"
 #: data/resources/shortcuts-dialog.ui:45
 msgctxt "shortcut window"
 msgid "Open Help"
-msgstr "Otvoriť nápovedu"
+msgstr "Otvoriť pomocníka"
 
 #: data/resources/shortcuts-dialog.ui:51
 msgctxt "shortcut window"
@@ -279,54 +292,106 @@ msgstr ""
 msgid "Copyright © 2020–2024 Christopher Davis et al."
 msgstr "Autorské práva © 2020–2024 Christopher Davis a iní"
 
-#: src/file_model.rs:211
+#: src/file_model.rs:213
 msgid "Could not list other files in directory."
 msgstr "Nepodarilo sa vypísať ostatné súbory v adresári."
 
+#. Translators: Color model CMYK, often not translated
+#: src/metadata.rs:168
+msgid "CMYK"
+msgstr "CMYK"
+
+#. Translators: Color model grayscale
+#: src/metadata.rs:172
+msgid "grayscale"
+msgstr "v odtieňoch sivej"
+
 #. Translators: Display of the f-number <https://en.wikipedia.org/wiki/F-number>. {} will be replaced with the number
-#: src/metadata.rs:256
+#: src/metadata.rs:290
 msgid "\\u{192}\\u{2215}{}"
 msgstr "\\u{192}\\u{2215}{}"
 
-#. Translators: Fractional exposure time (photography) in seconds
-#: src/metadata.rs:269
+#. Translators: Fractional exposure time (photography) in
+#. seconds
+#: src/metadata.rs:304
 msgid "1\\u{2215}{}\\u{202F}s"
 msgstr "1\\u{2215}{}\\u{202F}s"
 
 #. Translators: Exposure time (photography) in seconds
-#: src/metadata.rs:277
+#: src/metadata.rs:312
 msgid "{}\\u{202F}s"
 msgstr "{}\\u{202F}s"
 
-#: src/metadata.rs:291
+#: src/metadata.rs:326
 msgid "{}\\u{202F}mm"
 msgstr "{}\\u{202F}mm"
 
 #. Translators: short for "north" in GPS coordinate
-#: src/metadata.rs:331
+#: src/metadata.rs:417
 msgid "N"
 msgstr "S"
 
 #. Translators: short for "south" in GPS coordinate
-#: src/metadata.rs:335
+#: src/metadata.rs:421
 msgid "S"
 msgstr "J"
 
 #. Translators: short for "east" in GPS coordinate
-#: src/metadata.rs:344
+#: src/metadata.rs:430
 msgid "E"
 msgstr "V"
 
 #. Translators: short for "west" in GPS coordinate
-#: src/metadata.rs:348
+#: src/metadata.rs:434
 msgid "W"
 msgstr "Z"
 
+#: src/metadata.rs:515 src/metadata.rs:528
+msgid "Display P3"
+msgstr "Display P3"
+
+#: src/metadata.rs:518 src/metadata.rs:530
+msgid "sRGB"
+msgstr "sRGB"
+
+#: src/metadata.rs:521 src/metadata.rs:527
+msgid "DCI P3"
+msgstr "DCI P3"
+
+#: src/metadata.rs:529
+msgid "Rec.2020"
+msgstr "Rec.2020"
+
+#: src/metadata.rs:531 src/metadata.rs:539
+msgid "Unspecified"
+msgstr "Nešpecifikované"
+
+#: src/metadata.rs:532 src/metadata.rs:541 src/metadata.rs:551
+#, rust-format
+msgid "Unknown ({})"
+msgstr "Neznáme ({})"
+
+#: src/metadata.rs:538
+msgid "ICtCp"
+msgstr "ICtCp"
+
+#: src/metadata.rs:547
+msgid "DCI (Gamma 2.6)"
+msgstr "DCI (gama 2,6)"
+
+#: src/metadata.rs:548
+msgid "PQ"
+msgstr "PQ"
+
+#: src/metadata.rs:549
+msgid "sRGB (Piecewise Gamma 2.4)"
+msgstr "sRGB (po častiach definovaná gama 2,4)"
+
 #. / Returns localized date + time format
-#. Translators: This is the date and time format we use in metadata output etc.
-#. The format has to follow <https://docs.gtk.org/glib/method.DateTime.format.html>
-#. The default is already translated. Don't change if you are not sure what to
-#. use.
+#. Translators: This is the date and time format we use in metadata output
+#. etc. The format has to follow <https://docs.gtk.org/glib/method.DateTime.format.html>
+#. The default is already translated. Don't change if you are not sure what
+#. to use.
 #: src/util.rs:39
 msgid "%x %X"
 msgstr "%x %X"
@@ -441,12 +506,12 @@ msgstr "Zrkadlí vodorovne"
 msgid "Mirror Vertically"
 msgstr "Zrkadlí zvislo"
 
-#: src/widgets/edit/crop.ui:306 src/widgets/edit/crop.ui:429
+#: src/widgets/edit/crop.ui:306 src/widgets/edit/crop.ui:438
 msgid "_Reset"
 msgstr "O_bnoviť"
 
 # tooltip
-#: src/widgets/edit/crop.ui:307 src/widgets/edit/crop.ui:431
+#: src/widgets/edit/crop.ui:307 src/widgets/edit/crop.ui:430
 msgid "Undo Changes in this View"
 msgstr "Vráti späť zmeny v tomto zobrazení"
 
@@ -455,34 +520,67 @@ msgstr "Vráti späť zmeny v tomto zobrazení"
 msgid "Crop Selection"
 msgstr "Oreže výber"
 
-#. Translators: Filename suffix, {} is replaced by a number
-#: src/widgets/edit_window.rs:196
+#. Translators: Filename suffix, {} is replaced by a
+#. number
+#: src/widgets/edit_window.rs:208
 #, rust-format
 msgid " (Edited)"
 msgid_plural " (Edited {})"
-msgstr[0] " ({} upravených)"
+msgstr[0] " (Upravený {})"
 msgstr[1] " (Upravený)"
-msgstr[2] " ({} upravené)"
+msgstr[2] " (Upravený {})"
 
-#: src/widgets/edit_window.rs:290 src/widgets/edit_window.rs:316
+#: src/widgets/edit_window.rs:293
+msgid "Moving Original to Trash"
+msgstr "Presúva sa originál do koša"
+
+#: src/widgets/edit_window.rs:307 src/widgets/edit_window.rs:336
 msgid "Failed to save image."
 msgstr "Zlyhalo uloženie obrázku."
 
-#: src/widgets/edit_window.rs:344
+#: src/widgets/edit_window.rs:316
+msgid "Finalizing Save Operation"
+msgstr "Dokončuje sa operácia uloženia"
+
+#: src/widgets/edit_window.rs:368
 msgid "Editing Image"
 msgstr "Úprava obrázku"
 
-#: src/widgets/edit_window.rs:361
+#: src/widgets/edit_window.rs:385
 msgid "Failed to edit image."
 msgstr "Zlyhala úprava obrázku."
 
-#: src/widgets/edit_window.rs:371 src/widgets/edit_window.rs:394
+#: src/widgets/edit_window.rs:392
+msgid "Saving Image"
+msgstr "Ukladanie obrázku"
+
+#: src/widgets/edit_window.rs:411
 msgid "Failed to Save Image"
 msgstr "Zlyhalo uloženie obrázku"
 
-#: src/widgets/edit_window.rs:377
-msgid "Saving Image"
-msgstr "Ukladanie obrázku"
+#: src/widgets/edit_window.rs:527
+msgid "Save Changes?"
+msgstr "Uložiť zmeny?"
+
+#: src/widgets/edit_window.rs:529
+msgid ""
+"There are unsaved image editing changes. Closing without saving will "
+"permanently lose these modifications."
+msgstr ""
+"Existujú neuložené zmeny úprav obrázka. Zatvorením bez uloženia sa tieto "
+"úpravy natrvalo stratia."
+
+#: src/widgets/edit_window.rs:533 src/widgets/image_window.rs:705
+msgid "Cancel"
+msgstr "Zrušiť"
+
+#: src/widgets/edit_window.rs:534
+msgid "Discard"
+msgstr "Zahodiť"
+
+#: src/widgets/edit_window.rs:535
+msgid "Save"
+msgstr "Uložiť"
 
 #: src/widgets/edit_window.ui:64
 msgid "_Cancel"
@@ -542,7 +640,7 @@ msgstr "Kopírovať chybovú hlášku"
 msgid "Report _Issue"
 msgstr "_Nahlásiť problém"
 
-#: src/widgets/image_page.rs:225
+#: src/widgets/image_page.rs:224
 #, rust-format
 msgid ""
 "No image loaders available. Maybe the “glycin-loaders” package with "
@@ -551,48 +649,48 @@ msgstr ""
 "Nie sú k dispozícii žiadne programy na načítanie obrázkov. Možno bude "
 "potrebné nainštalovať balíček „glycin-loaders“ s kompatibilnou verziou „{}“."
 
-#: src/widgets/image_page.rs:243
+#: src/widgets/image_page.rs:242
 #, rust-format
 msgid "The image format “{} ({})” is known but not installed."
 msgstr "Formát obrázka „{} ({})“ je rozpoznaný, ale nie je nainštalovaný."
 
-#: src/widgets/image_page.rs:251
+#: src/widgets/image_page.rs:250
 #, rust-format
 msgid "Unknown image format “{} ({}).”"
 msgstr "Neznámy formát obrázka „{} ({}).“"
 
-#: src/widgets/image_page.rs:260
+#: src/widgets/image_page.rs:258
 msgid "There is not enough free memory available to load this image."
 msgstr "Na načítanie tohto obrázka nie je dostatok voľnej pamäte."
 
-#: src/widgets/image_page.rs:267
+#: src/widgets/image_page.rs:265
 #, rust-format
 msgid "Failed to load image file: {}"
 msgstr "Zlyhalo načítanie súboru s obrázkom: {}"
 
-#: src/widgets/image_page.rs:272
+#: src/widgets/image_page.rs:271
 msgid "Either the image file is corrupted or it contains unsupported elements."
 msgstr "Súbor obrázka je buď poškodený, alebo obsahuje nepodporované prvky."
 
 #: src/widgets/image_page.ui:6 src/widgets/image_window.ui:16
 msgid "_Open With…"
-msgstr "Otvoriť s…"
+msgstr "_Otvoriť s…"
 
 #: src/widgets/image_page.ui:10 src/widgets/image_window.ui:20
 msgid "_Print…"
-msgstr "Tlačiť…"
+msgstr "_Tlačiť…"
 
 #: src/widgets/image_page.ui:26 src/widgets/image_window.ui:36
 msgid "_Set as Background…"
-msgstr "Nastaviť ako pozadie…"
+msgstr "_Nastaviť ako pozadie…"
 
 #: src/widgets/image_page.ui:30 src/widgets/image_window.ui:40
 msgid "_Delete"
-msgstr "O_dstrániť"
+msgstr "_Odstrániť"
 
 #: src/widgets/image_page.ui:34
 msgid "_Copy"
-msgstr "Kopírovať"
+msgstr "_Kopírovať"
 
 #: src/widgets/image_page.ui:63
 msgid "Could not Load Image"
@@ -614,13 +712,13 @@ msgstr "Otočiť vľavo"
 msgid "Rotate Right"
 msgstr "Otočiť vpravo"
 
-#. Translators: This is a toast notification, informing the user that
-#. an image has been set as background.
-#: src/widgets/image_view.rs:866
+#. Translators: This is a toast notification, informing the user
+#. that an image has been set as background.
+#: src/widgets/image_view.rs:871
 msgid "Set as background."
 msgstr "Nastaviť ako pozadie."
 
-#: src/widgets/image_view.rs:872
+#: src/widgets/image_view.rs:877
 msgid "Could not set background."
 msgstr "Nepodarilo sa nastaviť ako pozadie."
 
@@ -660,63 +758,59 @@ msgstr "Vlastná úroveň priblíženia"
 msgid "Zoom to Specified Level"
 msgstr "Priblíži na určitú úroveň priblíženia"
 
-#: src/widgets/image_window.rs:510
+#: src/widgets/image_window.rs:514
 msgid "Supported image formats"
 msgstr "Podporované formáty obrázkov"
 
-#: src/widgets/image_window.rs:516
+#: src/widgets/image_window.rs:520
 msgid "All files"
 msgstr "Všetky súbory"
 
 # dialog title
-#: src/widgets/image_window.rs:523
+#: src/widgets/image_window.rs:527
 msgid "Open Image"
 msgstr "Otvorenie obrázka"
 
-#: src/widgets/image_window.rs:615
+#: src/widgets/image_window.rs:619
 msgid "Image copied to clipboard"
 msgstr "Obrázok bol skopírovaný do schránky"
 
-#: src/widgets/image_window.rs:636
+#: src/widgets/image_window.rs:640
 msgid "Image moved to trash"
 msgstr "Obrázok bol presunutý do koša"
 
-#: src/widgets/image_window.rs:637
+#: src/widgets/image_window.rs:641
 msgid "Undo"
 msgstr "Vrátiť späť"
 
-#: src/widgets/image_window.rs:667
+#: src/widgets/image_window.rs:671
 msgid "Failed to move image to trash"
 msgstr "Nepodarilo sa presunúť obrázok do koša"
 
-#: src/widgets/image_window.rs:691
+#: src/widgets/image_window.rs:695
 msgid "Permanently Delete Image?"
 msgstr "Natrvalo odstrániť obrázok?"
 
-#: src/widgets/image_window.rs:693
+#: src/widgets/image_window.rs:697
 #, rust-format
 msgid "After deleting the image “{}” it will be permanently lost."
 msgstr "Po odstránení obrázka „{}“ sa natrvalo stratí."
 
-#: src/widgets/image_window.rs:701
-msgid "Cancel"
-msgstr "Zrušiť"
-
-#: src/widgets/image_window.rs:702
+#: src/widgets/image_window.rs:706
 msgid "Delete"
 msgstr "Odstrániť"
 
-#: src/widgets/image_window.rs:713
+#: src/widgets/image_window.rs:717
 msgid "Failed to delete image"
 msgstr "Zlyhalo odstránenie obrázka"
 
 #: src/widgets/image_window.ui:6
 msgid "_New Window"
-msgstr "Nové okno"
+msgstr "_Nové okno"
 
 #: src/widgets/image_window.ui:10
 msgid "_Open…"
-msgstr "Otvoriť…"
+msgstr "_Otvoriť…"
 
 #: src/widgets/image_window.ui:46
 msgid "_Help"
@@ -724,7 +818,7 @@ msgstr "_Pomocník"
 
 #: src/widgets/image_window.ui:50
 msgid "_Keyboard Shortcuts"
-msgstr "Klávesové skratky"
+msgstr "_Klávesové skratky"
 
 #: src/widgets/image_window.ui:54
 msgid "_About Image Viewer"
@@ -758,7 +852,7 @@ msgstr "Pretiahnite a pustite obrázky sem"
 
 #: src/widgets/image_window.ui:225
 msgid "_Open Files…"
-msgstr "Otvoriť obrázky…"
+msgstr "_Otvoriť obrázky…"
 
 #: src/widgets/print.rs:109
 msgid "Top"
@@ -796,25 +890,25 @@ msgid "px"
 msgstr "px"
 
 #. Translators: {} is a placeholder for the filename
-#: src/widgets/print.rs:364
+#: src/widgets/print.rs:365
 #, rust-format
 msgid "Print “{}”"
-msgstr "Print „{}“"
+msgstr "Tlačiť „{}“"
 
-#: src/widgets/print.rs:477
+#: src/widgets/print.rs:472
 msgid "Continue…"
 msgstr "Pokračovať…"
 
 # dialog title
-#: src/widgets/print.rs:478
+#: src/widgets/print.rs:473
 msgid "Print Image"
 msgstr "Tlač obrázka"
 
-#: src/widgets/print.rs:797
+#: src/widgets/print.rs:784
 msgid "_Scale"
 msgstr "_Mierka"
 
-#: src/widgets/print.rs:800
+#: src/widgets/print.rs:787
 msgid "_Width"
 msgstr "Ší_rka"
 
@@ -879,30 +973,74 @@ msgstr "Vyp_lniť plochu"
 msgid "H_eight"
 msgstr "Výš_ka"
 
-#: src/widgets/properties_view.rs:258
+#: src/widgets/properties_view.rs:293
 msgid "Unknown"
 msgstr "Neznáme"
 
-#. Translators: Addition of image being transparent to format name
-#: src/widgets/properties_view.rs:262
-msgid ", transparent"
-msgstr ", priehľadný"
+#. Translators: Concatenation of attributes like "transparent,
+#. grayscale"
+#: src/widgets/properties_view.rs:297
+msgid ", "
+msgstr ", "
 
-#. Translators: Addition of image being grayscale to format name
-#: src/widgets/properties_view.rs:267
-msgid ", grayscale"
-msgstr ", v odtieňoch sivej"
+#. Translators: Addition of image being transparent to
+#. format name
+#: src/widgets/properties_view.rs:304
+msgid "transparent"
+msgstr "s priehľadnosťou"
 
 #. Translators: Addition of bit size to format name
-#: src/widgets/properties_view.rs:272
-msgid ", {}\\u{202F}bit"
-msgstr ", {}\\u{202F}bitov"
+#: src/widgets/properties_view.rs:316
+msgid "{}\\u{202F}bit"
+msgstr "{}\\u{202F}bit"
 
-#: src/widgets/properties_view.rs:290
+#: src/widgets/properties_view.rs:334
 msgid "{}\\u{202F}\\u{D7}\\u{202F}{}"
 msgstr "{}\\u{202F}\\u{D7}\\u{202F}{}"
 
-#: src/widgets/properties_view.rs:326
+#. Translators: Shorthand for centimeter
+#: src/widgets/properties_view.rs:373
+msgid " cm"
+msgstr " cm"
+
+#. Translators: Shorthand for inch
+#: src/widgets/properties_view.rs:377
+msgid "″"
+msgstr "″"
+
+#. Translators: Shorthand for meter
+#: src/widgets/properties_view.rs:381
+msgid " m"
+msgstr " m"
+
+#. Translators: Shorthand for millimeter
+#: src/widgets/properties_view.rs:385
+msgid " mm"
+msgstr " mm"
+
+#. Translators: Shorthand for pica (unit)
+#: src/widgets/properties_view.rs:389
+msgid " pc"
+msgstr " pc"
+
+#. Translators: Shorthand for pica (unit)
+#: src/widgets/properties_view.rs:393
+msgid " pt"
+msgstr " pt"
+
+#: src/widgets/properties_view.rs:405
+msgid "{}{}\\u{202F}\\u{D7}\\u{202F}{}{}"
+msgstr "{}{}\\u{202F}\\u{D7}\\u{202F}{}{}"
+
+#: src/widgets/properties_view.rs:422
+msgid "{}\\u{202F}DPI"
+msgstr "{}\\u{202F}DPI"
+
+#: src/widgets/properties_view.rs:426
+msgid "{}\\u{202F}DPI\\u{202F}\\u{D7}\\u{202F}{}\\u{202F}DPI"
+msgstr "{}\\u{202F}DPI\\u{202F}\\u{D7}\\u{202F}{}\\u{202F}DPI"
+
+#: src/widgets/properties_view.rs:454
 msgid "Image Coordinates Copied"
 msgstr "Súradnice obrázka boli skopírované"
 
@@ -920,68 +1058,119 @@ msgid "URI"
 msgstr "URI"
 
 #: src/widgets/properties_view.ui:66
+msgid "Physical Size"
+msgstr "Fyzické rozmery"
+
+#: src/widgets/properties_view.ui:76
+msgid "Resolution"
+msgstr "Rozlíšenie"
+
+#: src/widgets/properties_view.ui:86
 msgid "Image Format"
 msgstr "Formát obrázka"
 
-#: src/widgets/properties_view.ui:76
+#: src/widgets/properties_view.ui:96
 msgid "File Size"
 msgstr "Veľkosť obrázka"
 
-#: src/widgets/properties_view.ui:90
+#: src/widgets/properties_view.ui:110
 msgid "File Created"
 msgstr "Súbor vytvorený"
 
-#: src/widgets/properties_view.ui:100
+#: src/widgets/properties_view.ui:120
 msgid "File Modified"
 msgstr "Súbor upravený"
 
 #. Translators: This is a label for GPS coordinates
-#: src/widgets/properties_view.ui:114
+#: src/widgets/properties_view.ui:134
 msgid "Location"
 msgstr "Umiestnenie"
 
 # tooltip
-#: src/widgets/properties_view.ui:125
+#: src/widgets/properties_view.ui:145
 msgid "Copy Coordinates"
 msgstr "Skopíruje súradnice"
 
 # tooltip
-#: src/widgets/properties_view.ui:136
+#: src/widgets/properties_view.ui:156
 msgid "Open Location"
 msgstr "Otvorí umiestnenie"
 
-#: src/widgets/properties_view.ui:149
+#: src/widgets/properties_view.ui:169
 msgid "Originally Created"
 msgstr "Pôvodne vytvorený"
 
-#: src/widgets/properties_view.ui:159
+#: src/widgets/properties_view.ui:179
+msgid "Creator"
+msgstr "Tvorca"
+
+#: src/widgets/properties_view.ui:189
+msgid "Copyright"
+msgstr "Autorské práva"
+
+#: src/widgets/properties_view.ui:199
 msgid "Comment"
 msgstr "Komentár"
 
-#: src/widgets/properties_view.ui:169
+#: src/widgets/properties_view.ui:209
 msgid "Aperture"
 msgstr "Uzávierka"
 
-#: src/widgets/properties_view.ui:179
+#: src/widgets/properties_view.ui:219
 msgid "Exposure"
 msgstr "Expozícia"
 
-#: src/widgets/properties_view.ui:189
+#: src/widgets/properties_view.ui:229
 msgid "ISO"
 msgstr "ISO"
 
-#: src/widgets/properties_view.ui:199
+#: src/widgets/properties_view.ui:239
 msgid "Focal Length"
 msgstr "Ohnisková vzdialenosť"
 
-#: src/widgets/properties_view.ui:209
+#: src/widgets/properties_view.ui:249
 msgid "Maker, Model"
 msgstr "Výrobca, model"
 
+#: src/widgets/properties_view.ui:259
+msgid "Lens"
+msgstr "Objektív"
+
+#: src/widgets/properties_view.ui:269
+msgid "Software"
+msgstr "Softvér"
+
+#: src/widgets/properties_view.ui:279
+msgid "ICC Profile"
+msgstr "ICC profil"
+
+#: src/widgets/properties_view.ui:289
+msgid "CICP"
+msgstr "CICP"
+
 # btn label
-#: src/widgets/window.rs:225
+#: src/widgets/window.rs:256
 msgid "Show Details"
 msgstr "Zobraziť podrobnosti"
+
+#~ msgid "DCI"
+#~ msgstr "DCI"
+
+#~ msgid " cm"
+#~ msgstr " cm"
+
+#~| msgid "{} %"
+#~ msgid " m"
+#~ msgstr " m"
+
+#~ msgid " mm"
+#~ msgstr " mm"
+
+#~ msgid " pc"
+#~ msgstr " pc"
+
+#~ msgid " pt"
+#~ msgstr " pt"
 
 #~ msgid "Browse through your images and inspect their metadata with:"
 #~ msgstr "Prechádzajte svoje obrázky a kontrolujte ich metadáta pomocou:"
@@ -1001,9 +1190,6 @@ msgstr "Zobraziť podrobnosti"
 #~ msgctxt "shortcut window"
 #~ msgid "Gestures"
 #~ msgstr "Gestá"
-
-#~ msgid "{} %"
-#~ msgstr "{} %"
 
 #~ msgid "Copy to Clipboard"
 #~ msgstr "Kopírovať do schránky"
