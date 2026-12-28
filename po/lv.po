@@ -4,429 +4,892 @@
 # Aldis Tutins <alibaba@inbox.lv>, 2023.
 #
 # SPDX-FileCopyrightText: 2024 Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: Loupe main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/loupe/-/issues\n"
-"POT-Creation-Date: 2024-03-09 11:38+0000\n"
-"PO-Revision-Date: 2024-03-10 22:03+0200\n"
-"Last-Translator: Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>\n"
-"Language-Team: Latvian <lata-l10n@googlegroups.com>\n"
+"POT-Creation-Date: 2026-11-20 13:21+0000\n"
+"PO-Revision-Date: 2026-12-21 21:41+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <translation-team-lv@googlegroups.com>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 :"
-" 2);\n"
-"X-Generator: Lokalize 23.08.1\n"
+"Plural-Forms: nplurals=3; plural=(n%10==0 || (n%100>=11 && n%100<=19) ? 0 : "
+"n%10==1 && n%100!=11 ? 1 : 2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#: data/org.gnome.Loupe.desktop.in.in:2
+#: data/org.gnome.Loupe.metainfo.xml.in.in:6 src/about.rs:32
+#: src/widgets/image_window.rs:879
+msgid "Image Viewer"
+msgstr "Attēlu skatītājs"
 
 #: data/org.gnome.Loupe.desktop.in.in:3
-#: data/org.gnome.Loupe.metainfo.xml.in.in:6 src/about.rs:29 src/window.rs:880
-#| msgid "Image Size"
-msgid "Image Viewer"
-msgstr "Attēla skatītājs"
+#: data/org.gnome.Loupe.metainfo.xml.in.in:13
+msgid "View and edit images"
+msgstr "Skatīt un rediģēt attēlus"
 
 #: data/org.gnome.Loupe.desktop.in.in:11
-#| msgid "Picture;Slideshow;Graphics;Image Viewer;"
 msgid "Picture;Graphics;Loupe;"
 msgstr "Attēls;Grafika;Loupe;"
 
 #: data/org.gnome.Loupe.gschema.xml.in:6
-#| msgctxt "shortcut window"
-#| msgid "Toggle Image Properties"
 msgid "Show the image properties sidebar"
 msgstr "Rādīt attēla īpašību sānu joslu"
 
 #. developer_name tag deprecated with Appstream 1.0
-#: data/org.gnome.Loupe.metainfo.xml.in.in:8 src/about.rs:32
+#: data/org.gnome.Loupe.metainfo.xml.in.in:8
+#: data/org.gnome.Loupe.metainfo.xml.in.in:10 src/about.rs:35
 msgid "The GNOME Project"
 msgstr "GNOME projekts"
 
-#: data/org.gnome.Loupe.metainfo.xml.in.in:13
-msgid "View images"
-msgstr "Skatīt attēlus"
-
 #: data/org.gnome.Loupe.metainfo.xml.in.in:15
-#| msgid "Browse through your images and inspect their metadata."
-msgid "Browse through your images and inspect their metadata with:"
-msgstr "Pārlūkojiet savus attēlus un apskatiet to metadatus ar:"
+msgid ""
+"Explore images, view their metadata, and make quick edits by cropping, "
+"rotating, or flipping them."
+msgstr ""
+"Pārlūkojiet attēlus, skatiet to metadatus un ātri rediģējiet tos — "
+"apgrieziet, pagrieziet vai apmetiet."
 
-#: data/org.gnome.Loupe.metainfo.xml.in.in:17
-msgid "Fast GPU accelerated image rendering"
-msgstr "Ātru GPU paātrinātu attēlu renderēšanu"
+#: data/org.gnome.Loupe.metainfo.xml.in.in:28
+msgid "Main Window"
+msgstr "Galvenais logs"
 
-#: data/org.gnome.Loupe.metainfo.xml.in.in:18
-msgid "Tiled rendering for vector graphics"
-msgstr "Mozaīkas renderēšanu vektoru grafikai"
+#: data/org.gnome.Loupe.metainfo.xml.in.in:32
+msgid "Crop Tool"
+msgstr "Apgriešanas rīks"
 
-#: data/org.gnome.Loupe.metainfo.xml.in.in:19
-msgid "Extendable and sandboxed image decoding"
-msgstr "Paplašināmu un norobežotu attēlu atkodēšanu"
+#: data/org.gnome.Loupe.metainfo.xml.in.in:36
+msgid "Image Properties Panel"
+msgstr "Attēla īpašību panelis"
 
-#: data/org.gnome.Loupe.metainfo.xml.in.in:20
-msgid "Accessible presentation of the most important metadata."
-msgstr "Piekļūstama prezentācija vissvarīgākajiem metadatiem."
-
-#: data/resources/gtk/help-overlay.ui:11
+#: data/resources/shortcuts-dialog.ui:6
 msgctxt "shortcut window"
 msgid "General Shortcuts"
-msgstr "Vispārīgi īsinājumtaustiņi"
+msgstr "Vispārīgas saīsnes"
 
-#: data/resources/gtk/help-overlay.ui:14
+#: data/resources/shortcuts-dialog.ui:9
 msgctxt "shortcut window"
-msgid "Show Main Menu"
-msgstr "Rādīt galveno izvēlni"
+msgid "Copy Image or Selected Text to Clipboard"
+msgstr "Kopēt attēlu vai atlasīto tekstu starpliktuvē"
 
-#: data/resources/gtk/help-overlay.ui:20
-#| msgctxt "shortcut window"
-#| msgid "Copy Image to Clipboard"
-msgctxt "shortcut window"
-msgid "Copy Image or Metadata to Clipboard"
-msgstr "Kopēt attēlu vai metadatus uz starpliktuvi"
-
-#: data/resources/gtk/help-overlay.ui:26
+#: data/resources/shortcuts-dialog.ui:15
 msgctxt "shortcut window"
 msgid "Move Image to Trash"
-msgstr "Pārvietot attēlu uz miskasti"
+msgstr "Pārvietot attēlu uz atkritni"
 
-#: data/resources/gtk/help-overlay.ui:32
-#| msgid "Permanently Delete Image?"
+#: data/resources/shortcuts-dialog.ui:21
 msgctxt "shortcut window"
 msgid "Permanently Delete Image"
 msgstr "Neatgriezeniski dzēst attēlu"
 
-#: data/resources/gtk/help-overlay.ui:38
+#: data/resources/shortcuts-dialog.ui:27
 msgctxt "shortcut window"
-msgid "Toggle Image Properties"
-msgstr "Pārslēgt attēla īpašības"
+msgid "Open Image with Other App"
+msgstr "Atvērt attēlu ar citu lietotni"
 
-#: data/resources/gtk/help-overlay.ui:44
+#: data/resources/shortcuts-dialog.ui:33
 msgctxt "shortcut window"
 msgid "Set as Background"
 msgstr "Iestatīt kā fonu"
 
-#: data/resources/gtk/help-overlay.ui:50
-msgctxt "shortcut window"
-msgid "Toggle Fullscreen"
-msgstr "Pārslēgt uz pilnekrānu"
-
-#: data/resources/gtk/help-overlay.ui:56
-msgctxt "shortcut window"
-msgid "Leave Fullscreen"
-msgstr "Pamest pilnekrāna režīmu"
-
-#: data/resources/gtk/help-overlay.ui:62
+#: data/resources/shortcuts-dialog.ui:39
 msgctxt "shortcut window"
 msgid "New Window"
 msgstr "Jauns logs"
 
-#: data/resources/gtk/help-overlay.ui:68
-#| msgid "Open Image"
+#: data/resources/shortcuts-dialog.ui:45
 msgctxt "shortcut window"
 msgid "Open Help"
 msgstr "Atvērt palīdzību"
 
-#: data/resources/gtk/help-overlay.ui:74
+#: data/resources/shortcuts-dialog.ui:51
 msgctxt "shortcut window"
 msgid "Show Keyboard Shortcuts"
-msgstr "Rādīt tastatūras īsinājumtaustiņus"
+msgstr "Rādīt tastatūras saīsnes"
 
-#: data/resources/gtk/help-overlay.ui:80
+#: data/resources/shortcuts-dialog.ui:57
 msgctxt "shortcut window"
 msgid "Close Window"
 msgstr "Aizvērt logu"
 
-#: data/resources/gtk/help-overlay.ui:86
+#: data/resources/shortcuts-dialog.ui:63
 msgctxt "shortcut window"
 msgid "Quit"
 msgstr "Iziet"
 
-#: data/resources/gtk/help-overlay.ui:94
+#: data/resources/shortcuts-dialog.ui:71
 msgctxt "shortcut window"
 msgid "Navigate Images"
 msgstr "Navigācija pa attēliem"
 
-#: data/resources/gtk/help-overlay.ui:98 data/resources/gtk/help-overlay.ui:112
-#: data/resources/gtk/help-overlay.ui:224
-#: data/resources/gtk/help-overlay.ui:238
+#: data/resources/shortcuts-dialog.ui:75 data/resources/shortcuts-dialog.ui:89
 msgctxt "shortcut window"
 msgid "Next Image"
 msgstr "Nākamais attēls"
 
-#: data/resources/gtk/help-overlay.ui:105
-#: data/resources/gtk/help-overlay.ui:119
-#: data/resources/gtk/help-overlay.ui:231
-#: data/resources/gtk/help-overlay.ui:245
+#: data/resources/shortcuts-dialog.ui:82 data/resources/shortcuts-dialog.ui:96
 msgctxt "shortcut window"
 msgid "Previous Image"
 msgstr "Iepriekšējais attēls"
 
-#: data/resources/gtk/help-overlay.ui:125
+#: data/resources/shortcuts-dialog.ui:102
 msgctxt "shortcut window"
 msgid "First Image"
 msgstr "Pirmais attēls"
 
-#: data/resources/gtk/help-overlay.ui:131
+#: data/resources/shortcuts-dialog.ui:108
 msgctxt "shortcut window"
 msgid "Last Image"
 msgstr "Pēdējais attēls"
 
-#: data/resources/gtk/help-overlay.ui:139
+#: data/resources/shortcuts-dialog.ui:116
 msgctxt "shortcut window"
 msgid "Rotate Image"
 msgstr "Pagriezt attēlu"
 
-#: data/resources/gtk/help-overlay.ui:142
-#: data/resources/gtk/help-overlay.ui:263
+#: data/resources/shortcuts-dialog.ui:119
+#: data/resources/shortcuts-dialog.ui:253
 msgctxt "shortcut window"
 msgid "Rotate Clockwise"
 msgstr "Pagriezt pulksteņrādītāja virzienā"
 
-#: data/resources/gtk/help-overlay.ui:148
-#: data/resources/gtk/help-overlay.ui:269
+#: data/resources/shortcuts-dialog.ui:125
+#: data/resources/shortcuts-dialog.ui:259
 msgctxt "shortcut window"
 msgid "Rotate Counterclockwise"
 msgstr "Pagriezt pretēji pulksteņrādītājam"
 
-#: data/resources/gtk/help-overlay.ui:156
+#: data/resources/shortcuts-dialog.ui:133
 msgctxt "shortcut window"
 msgid "Zoom Image"
 msgstr "Attēla mērogošana"
 
-#: data/resources/gtk/help-overlay.ui:159
-#: data/resources/gtk/help-overlay.ui:251
+#: data/resources/shortcuts-dialog.ui:136
 msgctxt "shortcut window"
 msgid "Zoom In"
 msgstr "Tuvināt"
 
-#: data/resources/gtk/help-overlay.ui:165
-#: data/resources/gtk/help-overlay.ui:257
+#: data/resources/shortcuts-dialog.ui:142
 msgctxt "shortcut window"
 msgid "Zoom Out"
 msgstr "Tālināt"
 
-#: data/resources/gtk/help-overlay.ui:171
+#: data/resources/shortcuts-dialog.ui:148
 msgctxt "shortcut window"
 msgid "Best Fit"
-msgstr "Labākā saderība"
+msgstr "Ietilpināt"
 
-#: data/resources/gtk/help-overlay.ui:177
+#: data/resources/shortcuts-dialog.ui:154
 msgctxt "shortcut window"
 msgid "Original Scale"
 msgstr "Sākotnējais mērogs"
 
-#: data/resources/gtk/help-overlay.ui:183
+#: data/resources/shortcuts-dialog.ui:160
 msgctxt "shortcut window"
 msgid "200% Scale"
 msgstr "200% mērogs"
 
-#: data/resources/gtk/help-overlay.ui:191
+#: data/resources/shortcuts-dialog.ui:168
 msgctxt "shortcut window"
 msgid "Pan View"
-msgstr "Panoramēšanas skats"
+msgstr "Skata panoramēšana"
 
-#: data/resources/gtk/help-overlay.ui:194
+#: data/resources/shortcuts-dialog.ui:171
 msgctxt "shortcut window"
 msgid "Pan Left"
 msgstr "Panoramēt pa kreisi"
 
-#: data/resources/gtk/help-overlay.ui:200
+#: data/resources/shortcuts-dialog.ui:177
 msgctxt "shortcut window"
 msgid "Pan Right"
 msgstr "Panoramēt pa labi"
 
-#: data/resources/gtk/help-overlay.ui:206
+#: data/resources/shortcuts-dialog.ui:183
 msgctxt "shortcut window"
 msgid "Pan Up"
 msgstr "Panoramēt uz augšu"
 
-#: data/resources/gtk/help-overlay.ui:212
+#: data/resources/shortcuts-dialog.ui:189
 msgctxt "shortcut window"
 msgid "Pan Down"
 msgstr "Panoramēt uz leju"
 
-#: data/resources/gtk/help-overlay.ui:220
+#: data/resources/shortcuts-dialog.ui:197
 msgctxt "shortcut window"
-msgid "Gestures"
-msgstr "Žesti"
+msgid "View"
+msgstr "Skats"
 
-#. Translators: Replace "translator-credits" with your names, one name per line
-#: src/about.rs:41
+#: data/resources/shortcuts-dialog.ui:200
+msgctxt "shortcut window"
+msgid "Toggle Fullscreen"
+msgstr "Pārslēgt pilnekrāna režīmu"
+
+#: data/resources/shortcuts-dialog.ui:206
+msgctxt "shortcut window"
+msgid "Leave Fullscreen"
+msgstr "Iziet no pilnekrāna režīma"
+
+#: data/resources/shortcuts-dialog.ui:212
+msgctxt "shortcut window"
+msgid "Toggle Image Properties"
+msgstr "Pārslēgt attēla īpašības"
+
+#: data/resources/shortcuts-dialog.ui:218
+msgctxt "shortcut window"
+msgid "Show Main Menu"
+msgstr "Rādīt galveno izvēlni"
+
+#: data/resources/shortcuts-dialog.ui:226
+msgctxt "shortcut window"
+msgid "Editing"
+msgstr "Rediģēšana"
+
+#: data/resources/shortcuts-dialog.ui:229
+msgctxt "shortcut window"
+msgid "Open Editing View"
+msgstr "Atvērt rediģēšanas skatu"
+
+#: data/resources/shortcuts-dialog.ui:235
+msgctxt "shortcut window"
+msgid "Replace Original"
+msgstr "Aizstāt oriģinālu"
+
+#: data/resources/shortcuts-dialog.ui:241
+msgctxt "shortcut window"
+msgid "Save As"
+msgstr "Saglabāt kā"
+
+#: data/resources/shortcuts-dialog.ui:247
+msgctxt "shortcut window"
+msgid "Cancel"
+msgstr "Atcelt"
+
+#: data/resources/shortcuts-dialog.ui:265
+msgctxt "shortcut window"
+msgid "Mirror Horizontally"
+msgstr "Apmest horizontāli"
+
+#: data/resources/shortcuts-dialog.ui:271
+msgctxt "shortcut window"
+msgid "Mirror Vertically"
+msgstr "Apmest vertikāli"
+
+#: data/resources/shortcuts-dialog.ui:277
+msgctxt "shortcut window"
+msgid "Apply Crop"
+msgstr "Lietot apgriešanu"
+
+#. Translators: Replace "translator-credits" with your names, one name per
+#. line
+#: src/about.rs:45
 msgid "translator-credits"
 msgstr ""
-"Aldis Tutins"
-"Rūdolfs Mazurs"
+"Aldis Tutins\n"
+"Rūdolfs Mazurs\n"
+"Rihards Priedītis <rprieditis@gmail.com>"
 
-#: src/about.rs:42
-#| msgid "Copyright © 2020–2023 Christopher Davis et al."
+#: src/about.rs:46
 msgid "Copyright © 2020–2024 Christopher Davis et al."
-msgstr "Autortiesības © 2020–2024 Kristofers Deivis un citi"
+msgstr "Autortiesības © 2020–2024 Kristofers Deivis un citi."
 
-#: src/file_model.rs:128
+#: src/file_model.rs:211
 msgid "Could not list other files in directory."
-msgstr "Neizdevās uzskaitīt citas datnes direktorijā."
+msgstr "Neizdevās uzskaitīt citas datnes mapē."
+
+#. Translators: Display of the f-number
+#. <https://en.wikipedia.org/wiki/F-number>. {} will be replaced with the
+#. number
+#: src/metadata.rs:270
+msgid "\\u{192}\\u{2215}{}"
+msgstr "\\u{192}\\u{2215}{}"
+
+#. Translators: Fractional exposure time (photography) in seconds
+#: src/metadata.rs:283
+msgid "1\\u{2215}{}\\u{202F}s"
+msgstr "1\\u{2215}{}\\u{202F}s"
+
+#. Translators: Exposure time (photography) in seconds
+#: src/metadata.rs:291
+msgid "{}\\u{202F}s"
+msgstr "{}\\u{202F}s"
+
+#: src/metadata.rs:305
+msgid "{}\\u{202F}mm"
+msgstr "{}\\u{202F}mm"
 
 #. Translators: short for "north" in GPS coordinate
-#: src/metadata/gps.rs:165
+#: src/metadata.rs:395
 msgid "N"
 msgstr "Z"
 
 #. Translators: short for "south" in GPS coordinate
-#: src/metadata/gps.rs:168
+#: src/metadata.rs:399
 msgid "S"
 msgstr "D"
 
 #. Translators: short for "east" in GPS coordinate
-#: src/metadata/gps.rs:190
+#: src/metadata.rs:408
 msgid "E"
 msgstr "A"
 
 #. Translators: short for "west" in GPS coordinate
-#: src/metadata/gps.rs:193
+#: src/metadata.rs:412
 msgid "W"
 msgstr "R"
 
-#. Translators: Unit for exposure time in seconds
-#: src/metadata/mod.rs:260
-msgid "1\\u{2215}{}\\u{202F}s"
-msgstr "1\\u{2215}{}\\u{202F}s"
+#: src/metadata.rs:492
+msgid "DCI P3"
+msgstr "DCI P3"
 
-#. Translators: Unit for focal length in millimeters
-#: src/metadata/mod.rs:285
-msgid "{}\\u{202F}mm"
-msgstr "{}\\u{202F}mm"
+#: src/metadata.rs:493
+msgid "Display P3"
+msgstr "Display P3"
 
-#. Translators: This is the date and time format we use in metadata output etc.
-#. The format has to follow <https://docs.gtk.org/glib/method.DateTime.format.html>
+#: src/metadata.rs:494
+msgid "Rec.2020"
+msgstr "Rec.2020"
+
+#: src/metadata.rs:495
+msgid "sRGB"
+msgstr "sRGB"
+
+#: src/metadata.rs:496 src/metadata.rs:504
+msgid "Unspecified"
+msgstr "Nenorādīts"
+
+#: src/metadata.rs:497 src/metadata.rs:506 src/metadata.rs:516
+#, rust-format
+msgid "Unknown ({})"
+msgstr "Nezināms ({})"
+
+#: src/metadata.rs:503
+msgid "ICtCp"
+msgstr "ICtCp"
+
+#: src/metadata.rs:512
+msgid "DCI"
+msgstr "DCI"
+
+#: src/metadata.rs:513
+msgid "PQ"
+msgstr "PQ"
+
+#: src/metadata.rs:514
+msgid "Gamma 2.4"
+msgstr "Gamma 2.4"
+
+#. / Returns localized date + time format
+#. Translators: This is the date and time format we use in metadata output
+#. etc.
+#. The format has to follow
+#. <https://docs.gtk.org/glib/method.DateTime.format.html>
 #. The default is already translated. Don't change if you are not sure what to
 #. use.
-#: src/util/mod.rs:37
-#, c-format
+#: src/util.rs:39
 msgid "%x %X"
 msgstr "%x %X"
 
-#: src/util/mod.rs:180 src/window.rs:701
+#: src/util.rs:182
 msgid "Failed to restore image from trash"
-msgstr "Neizdevās atjaunot attēlu no miskastes"
+msgstr "Neizdevās atjaunot attēlu no atkritnes"
 
-#: src/util/mod.rs:201
-msgid "Failed to open image"
-msgstr "Neizdevās atvērt attēlu"
+#: src/widgets/drag_overlay.ui:15
+msgid "Drop Image to View"
+msgstr "Nometiet attēlu, lai to skatītu"
 
-#: src/widgets/image_page.ui:6 src/window.ui:16
-msgid "_Open With…"
-msgstr "_Atvērt ar..."
+#: src/widgets/edit/crop.rs:363
+msgid "Failed to Edit Image"
+msgstr "Neizdevās rediģēt attēlu"
 
-#: src/widgets/image_page.ui:14 src/window.ui:24
-msgid "_Print…"
-msgstr "_Drukāt..."
+#: src/widgets/edit/crop.ui:6
+msgid "Free"
+msgstr "Brīvi"
 
-#: src/widgets/image_page.ui:18
-msgid "_Copy"
-msgstr "_Kopēt"
+#: src/widgets/edit/crop.ui:11
+msgid "Original"
+msgstr "Oriģināls"
 
-#: src/widgets/image_page.ui:23 src/window.ui:29
+#: src/widgets/edit/crop.ui:16
+msgid "Square"
+msgstr "Kvadrāts"
+
+#: src/widgets/edit/crop.ui:21
+msgid "5:4"
+msgstr "5:4"
+
+#: src/widgets/edit/crop.ui:26
+msgid "4:3"
+msgstr "4:3"
+
+#: src/widgets/edit/crop.ui:31
+msgid "3:2"
+msgstr "3:2"
+
+#: src/widgets/edit/crop.ui:36
+msgid "16:9"
+msgstr "16:9"
+
+#: src/widgets/edit/crop.ui:77 src/widgets/edit/crop.ui:364
+msgid "Aspect Ratio"
+msgstr "Malu attiecība"
+
+#: src/widgets/edit/crop.ui:91
+msgid "_Free"
+msgstr "_Brīvi"
+
+#: src/widgets/edit/crop.ui:109
+msgid "_Original"
+msgstr "_Oriģināls"
+
+#: src/widgets/edit/crop.ui:127
+msgid "_Square"
+msgstr "_Kvadrāts"
+
+#: src/widgets/edit/crop.ui:145
+msgid "_5:4"
+msgstr "_5:4"
+
+#: src/widgets/edit/crop.ui:166
+msgid "_4:3"
+msgstr "_4:3"
+
+#: src/widgets/edit/crop.ui:187
+msgid "_3:2"
+msgstr "_3:2"
+
+#: src/widgets/edit/crop.ui:208
+msgid "_16:9"
+msgstr "_16:9"
+
+#: src/widgets/edit/crop.ui:231 src/widgets/edit/crop.ui:377
+msgid "Orientation Landscape"
+msgstr "Ainavas orientācija"
+
+#: src/widgets/edit/crop.ui:240 src/widgets/edit/crop.ui:389
+msgid "Orientation Portrait"
+msgstr "Portreta orientācija"
+
+#: src/widgets/edit/crop.ui:252 src/widgets/image_page.ui:15
+#: src/widgets/image_window.ui:25
 msgid "Rotate"
 msgstr "Pagriezt"
 
-#: src/widgets/image_page.ui:34 src/window.ui:40
+#: src/widgets/edit/crop.ui:261 src/widgets/edit/crop.ui:407
+msgid "Rotate Counter Clockwise"
+msgstr "Pagriezt pretēji pulksteņrādītājam"
+
+#: src/widgets/edit/crop.ui:268
+msgid "Rotate Clockwise"
+msgstr "Pagriezt pulksteņrādītāja virzienā"
+
+#: src/widgets/edit/crop.ui:278
+msgid "Flip"
+msgstr "Apmest"
+
+#: src/widgets/edit/crop.ui:287 src/widgets/edit/crop.ui:415
+msgid "Mirror Horizontally"
+msgstr "Apmest horizontāli"
+
+#: src/widgets/edit/crop.ui:294
+msgid "Mirror Vertically"
+msgstr "Apmest vertikāli"
+
+#: src/widgets/edit/crop.ui:306 src/widgets/edit/crop.ui:429
+msgid "_Reset"
+msgstr "_Atiestatīt"
+
+#: src/widgets/edit/crop.ui:307 src/widgets/edit/crop.ui:431
+msgid "Undo Changes in this View"
+msgstr "Atsaukt izmaiņas šajā skatā"
+
+#: src/widgets/edit/crop_selection.ui:46
+msgid "Crop Selection"
+msgstr "Apgriezt atlasi"
+
+#. Translators: Filename suffix, {} is replaced by a number
+#: src/widgets/edit_window.rs:207
+#, rust-format
+msgid " (Edited)"
+msgid_plural " (Edited {})"
+msgstr[0] " (rediģēts {})"
+msgstr[1] " (rediģēts {})"
+msgstr[2] " (rediģēts {})"
+
+#: src/widgets/edit_window.rs:292
+msgid "Moving Original to Trash"
+msgstr "Pārvieto oriģinālu uz atkritni"
+
+#: src/widgets/edit_window.rs:306 src/widgets/edit_window.rs:335
+msgid "Failed to save image."
+msgstr "Neizdevās saglabāt attēlu."
+
+#: src/widgets/edit_window.rs:315
+msgid "Finalizing Save Operation"
+msgstr "Pabeidz saglabāšanu"
+
+#: src/widgets/edit_window.rs:367
+msgid "Editing Image"
+msgstr "Rediģē attēlu"
+
+#: src/widgets/edit_window.rs:384
+msgid "Failed to edit image."
+msgstr "Neizdevās rediģēt attēlu."
+
+#: src/widgets/edit_window.rs:391
+msgid "Saving Image"
+msgstr "Saglabā attēlu"
+
+#: src/widgets/edit_window.rs:410
+msgid "Failed to Save Image"
+msgstr "Neizdevās saglabāt attēlu"
+
+#: src/widgets/edit_window.rs:526
+msgid "Save Changes?"
+msgstr "Saglabāt izmaiņas?"
+
+#: src/widgets/edit_window.rs:528
+msgid ""
+"There are unsaved image editing changes. Closing without saving will "
+"permanently lose these modifications."
+msgstr ""
+"Ir nesaglabātas attēla rediģēšanas izmaiņas. Aizverot bez saglabāšanas, šīs "
+"izmaiņas tiks neatgriezeniski zaudētas."
+
+#: src/widgets/edit_window.rs:532 src/widgets/image_window.rs:700
+msgid "Cancel"
+msgstr "Atcelt"
+
+#: src/widgets/edit_window.rs:533
+msgid "Discard"
+msgstr "Nesaglabāt"
+
+#: src/widgets/edit_window.rs:534
+msgid "Save"
+msgstr "Saglabāt"
+
+#: src/widgets/edit_window.ui:64
+msgid "_Cancel"
+msgstr "_Atcelt"
+
+#: src/widgets/edit_window.ui:71
+msgid "_Save"
+msgstr "_Saglabāt"
+
+#: src/widgets/edit_window.ui:92
+msgid "_Save As…"
+msgstr "_Saglabāt kā…"
+
+#: src/widgets/edit_window.ui:100
+msgid "Keep original and create a new file"
+msgstr "Paturēt oriģinālu un izveidot jaunu datni"
+
+#: src/widgets/edit_window.ui:120
+msgid "_Replace Original"
+msgstr "_Aizstāt oriģinālu"
+
+#: src/widgets/edit_window.ui:128
+msgid "Original image will be moved to the trash"
+msgstr "Oriģinālais attēls tiks pārvietots uz atkritni"
+
+#: src/widgets/error_details.rs:80
+msgid ""
+"The following error occurred. If you think this is an issue with the "
+"program, please include this information when you report the error."
+msgstr ""
+"Radās šāda kļūda. Ja domājat, ka tā ir programmas problēma, lūdzu, "
+"iekļaujiet šo informāciju, ziņojot par kļūdu."
+
+#: src/widgets/error_details.ui:4
+msgid "Error Details"
+msgstr "Sīkāka informācija par kļūdu"
+
+#: src/widgets/error_details.ui:19
+msgid ""
+"The image loader reported the following when trying to load or edit the "
+"image. Please include this information when you report an error. If "
+"possible, please also provide the image that causes the issue."
+msgstr ""
+"Attēlu ielādētājs, mēģinot ielādēt vai rediģēt attēlu, ziņoja šo. Lūdzu, "
+"iekļaujiet šo informāciju, ziņojot par kļūdu. Ja iespējams, pievienojiet arī "
+"attēlu, kas rada problēmu."
+
+#: src/widgets/error_details.ui:24
+msgid "Error Message"
+msgstr "Kļūdas ziņojums"
+
+#: src/widgets/error_details.ui:28
+msgid "Copy Error Message"
+msgstr "Kopēt kļūdas ziņojumu"
+
+#: src/widgets/error_details.ui:68
+msgid "Report _Issue"
+msgstr "Ziņot par _problēmu"
+
+#: src/widgets/image_page.rs:225
+#, rust-format
+msgid ""
+"No image loaders available. Maybe the “glycin-loaders” package with "
+"compatibility version “{}” is not installed."
+msgstr ""
+"Nav pieejamu attēlu ielādētāju. Varbūt nav instalēta pakotne „glycin-"
+"loaders” ar saderības versiju „{}”."
+
+#: src/widgets/image_page.rs:243
+#, rust-format
+msgid "The image format “{} ({})” is known but not installed."
+msgstr "Attēla formāts „{} ({})” ir zināms, bet nav instalēts."
+
+#: src/widgets/image_page.rs:251
+#, rust-format
+msgid "Unknown image format “{} ({}).”"
+msgstr "Nezināms attēla formāts „{} ({}).”"
+
+#: src/widgets/image_page.rs:260
+msgid "There is not enough free memory available to load this image."
+msgstr "Nav pietiekami daudz brīvas atmiņas, lai ielādētu šo attēlu."
+
+#: src/widgets/image_page.rs:267
+#, rust-format
+msgid "Failed to load image file: {}"
+msgstr "Neizdevās ielādēt attēla datni: {}"
+
+#: src/widgets/image_page.rs:272
+msgid "Either the image file is corrupted or it contains unsupported elements."
+msgstr "Attēla datne ir bojāta, vai arī tajā ir neatbalstīti elementi."
+
+#: src/widgets/image_page.ui:6 src/widgets/image_window.ui:16
+msgid "_Open With…"
+msgstr "_Atvērt ar…"
+
+#: src/widgets/image_page.ui:10 src/widgets/image_window.ui:20
+msgid "_Print…"
+msgstr "_Drukāt…"
+
+#: src/widgets/image_page.ui:26 src/widgets/image_window.ui:36
 msgid "_Set as Background…"
 msgstr "Ie_statīt kā fonu…"
+
+#: src/widgets/image_page.ui:30 src/widgets/image_window.ui:40
+msgid "_Delete"
+msgstr "_Dzēst"
+
+#: src/widgets/image_page.ui:34
+msgid "_Copy"
+msgstr "_Kopēt"
 
 #: src/widgets/image_page.ui:63
 msgid "Could not Load Image"
 msgstr "Neizdevās ielādēt attēlu"
 
-#: src/widgets/image_page.ui:97 src/window.ui:106
+#: src/widgets/image_page.ui:71
+msgid "More _Information"
+msgstr "Vairāk _informācijas"
+
+#: src/widgets/image_page.ui:81
+msgid "_Reload"
+msgstr "_Pārlādēt"
+
+#: src/widgets/image_page.ui:123 src/widgets/image_window.ui:101
 msgid "Rotate Left"
 msgstr "Pagriezt pa kreisi"
 
-#: src/widgets/image_page.ui:107 src/window.ui:116
+#: src/widgets/image_page.ui:133 src/widgets/image_window.ui:111
 msgid "Rotate Right"
 msgstr "Pagriezt pa labi"
 
 #. Translators: This is a toast notification, informing the user that
 #. an image has been set as background.
-#: src/widgets/image_view.rs:682
+#: src/widgets/image_view.rs:870
 msgid "Set as background."
 msgstr "Iestatīt kā fonu."
 
-#: src/widgets/image_view.rs:695
+#: src/widgets/image_view.rs:876
 msgid "Could not set background."
-msgstr "Neizdevās ielikt kā fona attēlu."
+msgstr "Neizdevās iestatīt kā fonu."
 
-#: src/widgets/image_view.ui:27
+#: src/widgets/image_view.ui:26
 msgid "Previous Image"
 msgstr "Iepriekšējais attēls"
 
-#: src/widgets/image_view.ui:38
+#: src/widgets/image_view.ui:36
 msgid "Next Image"
-msgstr "Nākošais attēls"
+msgstr "Nākamais attēls"
 
-#: src/widgets/image_view.ui:63
+#: src/widgets/image_view.ui:66
 msgid "Zoom Out"
-msgstr "Attālināt"
+msgstr "Tālināt"
 
-#: src/widgets/image_view.ui:74
+#: src/widgets/image_view.ui:77
 msgid "Zoom In"
-msgstr "Pietuvināt"
+msgstr "Tuvināt"
 
-#: src/widgets/image_view.ui:85
+#: src/widgets/image_view.ui:92
+msgid "Toggle Zoom"
+msgstr "Pārslēgt tālummaiņu"
+
+#: src/widgets/image_view.ui:100
+msgid "Zoom to Specific Level"
+msgstr "Tālummainīt līdz konkrētam līmenim"
+
+#: src/widgets/image_view.ui:229
+msgid "Custom Zoom Level"
+msgstr "Pielāgots tālummaiņas līmenis"
+
+#: src/widgets/image_view.ui:235
+msgid "Zoom to Specified Level"
+msgstr "Tālummainīt līdz norādītajam līmenim"
+
+#: src/widgets/image_window.rs:509
+msgid "Supported image formats"
+msgstr "Atbalstītie attēlu formāti"
+
+#: src/widgets/image_window.rs:515
+msgid "All files"
+msgstr "Visas datnes"
+
+#: src/widgets/image_window.rs:522
+msgid "Open Image"
+msgstr "Atvērt attēlu"
+
+#: src/widgets/image_window.rs:614
+msgid "Image copied to clipboard"
+msgstr "Attēls nokopēts starpliktuvē"
+
+#: src/widgets/image_window.rs:635
+msgid "Image moved to trash"
+msgstr "Attēls pārvietots uz atkritni"
+
+#: src/widgets/image_window.rs:636
+msgid "Undo"
+msgstr "Atsaukt"
+
+#: src/widgets/image_window.rs:666
+msgid "Failed to move image to trash"
+msgstr "Neizdevās attēlu pārvietot uz atkritni"
+
+#: src/widgets/image_window.rs:690
+msgid "Permanently Delete Image?"
+msgstr "Neatgriezeniski dzēst attēlu?"
+
+#: src/widgets/image_window.rs:692
+#, rust-format
+msgid "After deleting the image “{}” it will be permanently lost."
+msgstr "Pēc attēla „{}” dzēšanas tas būs neatgriezeniski zudis."
+
+#: src/widgets/image_window.rs:701
+msgid "Delete"
+msgstr "Dzēst"
+
+#: src/widgets/image_window.rs:712
+msgid "Failed to delete image"
+msgstr "Neizdevās izdzēst attēlu"
+
+#: src/widgets/image_window.ui:6
+msgid "_New Window"
+msgstr "Jau_ns logs"
+
+#: src/widgets/image_window.ui:10
+msgid "_Open…"
+msgstr "_Atvērt…"
+
+#: src/widgets/image_window.ui:46
+msgid "_Help"
+msgstr "_Palīdzība"
+
+#: src/widgets/image_window.ui:50
+msgid "_Keyboard Shortcuts"
+msgstr "_Tastatūras saīsnes"
+
+#: src/widgets/image_window.ui:54
+msgid "_About Image Viewer"
+msgstr "Par _attēlu skatītāju"
+
+#: src/widgets/image_window.ui:87
 msgid "Toggle Fullscreen"
-msgstr "Pārslēgt uz pilnekrānu"
+msgstr "Pārslēgt pilnekrāna režīmu"
 
-#: src/widgets/print.rs:116
+#: src/widgets/image_window.ui:93
+msgid "Main Menu"
+msgstr "Galvenā izvēlne"
+
+#: src/widgets/image_window.ui:125
+msgid "Image Properties"
+msgstr "Attēla īpašības"
+
+#: src/widgets/image_window.ui:132
+msgid "Edit Image"
+msgstr "Rediģēt attēlu"
+
+#: src/widgets/image_window.ui:220
+msgid "View and Edit Images"
+msgstr "Skatīt un rediģēt attēlus"
+
+#: src/widgets/image_window.ui:221
+msgid "Drag and drop images here"
+msgstr "Pārvelciet attēlus uz šejieni"
+
+#: src/widgets/image_window.ui:225
+msgid "_Open Files…"
+msgstr "_Atvērt datnes…"
+
+#: src/widgets/print.rs:109
 msgid "Top"
 msgstr "Augšā"
 
-#: src/widgets/print.rs:117
+#: src/widgets/print.rs:110
 msgid "Center"
 msgstr "Vidū"
 
-#: src/widgets/print.rs:118
+#: src/widgets/print.rs:111
 msgid "Bottom"
 msgstr "Apakšā"
 
-#: src/widgets/print.rs:119
-#| msgctxt "shortcut window"
-#| msgid "Pan Left"
+#: src/widgets/print.rs:112
 msgid "Left"
 msgstr "Pa kreisi"
 
-#: src/widgets/print.rs:120
-#| msgctxt "shortcut window"
-#| msgid "Pan Right"
+#: src/widgets/print.rs:113
 msgid "Right"
 msgstr "Pa labi"
 
 #. Translators: Shorthand for centimeter
-#: src/widgets/print.rs:156
+#: src/widgets/print.rs:149
 msgid "cm"
 msgstr "cm"
 
 #. Translators: Shorthand for inch
-#: src/widgets/print.rs:158
+#: src/widgets/print.rs:151
 msgid "in"
 msgstr "collas"
 
 #. Translators: Shorthand for pixel
-#: src/widgets/print.rs:160
+#: src/widgets/print.rs:153
 msgid "px"
 msgstr "px"
 
 #. Translators: {} is a placeholder for the filename
-#: src/widgets/print.rs:371
-#| msgid "_Print…"
+#: src/widgets/print.rs:365
+#, rust-format
 msgid "Print “{}”"
-msgstr "Drukāt “{}”"
+msgstr "Drukāt „{}”"
 
-#: src/widgets/print.rs:782
-#| msgctxt "shortcut window"
-#| msgid "200% Scale"
+#: src/widgets/print.rs:472
+msgid "Continue…"
+msgstr "Turpināt…"
+
+#: src/widgets/print.rs:473
+msgid "Print Image"
+msgstr "Drukāt attēlu"
+
+#: src/widgets/print.rs:784
 msgid "_Scale"
 msgstr "Mērog_s"
 
-#: src/widgets/print.rs:785
+#: src/widgets/print.rs:787
 msgid "_Width"
 msgstr "_Platums"
 
@@ -436,27 +899,22 @@ msgid "_Back"
 msgstr "_Atpakaļ"
 
 #: src/widgets/print.ui:37
-#| msgid "Print"
 msgid "_Print"
 msgstr "_Drukāt"
 
 #: src/widgets/print.ui:56
-#| msgid "Image Layout"
 msgid "Layout"
 msgstr "Izkārtojums"
 
 #: src/widgets/print.ui:59
-#| msgid "Open Location"
 msgid "_Orientation"
 msgstr "_Orientācija"
 
 #: src/widgets/print.ui:72
-#| msgid "Portrait page orientation"
 msgid "Portrait Page Orientation"
 msgstr "Portreta lapas orientācija"
 
 #: src/widgets/print.ui:80
-#| msgid "Landscape page orientation"
 msgid "Landscape Page Orientation"
 msgstr "Ainavas lapas orientācija"
 
@@ -465,7 +923,6 @@ msgid "_Alignment"
 msgstr "_Līdzinājums"
 
 #: src/widgets/print.ui:108
-#| msgid "Top Margin"
 msgid "Margins"
 msgstr "Apmales"
 
@@ -481,261 +938,192 @@ msgstr "_Horizontāli"
 msgid "_Vertical"
 msgstr "_Vertikāli"
 
-#: src/widgets/print.ui:142 src/widgets/properties_view.ui:53
+#: src/widgets/print.ui:142 src/widgets/properties_view.ui:56
 msgid "Image Size"
 msgstr "Attēla izmērs"
 
 #: src/widgets/print.ui:145
-#| msgid "Image Size"
 msgid "Image Size Units"
 msgstr "Attēla izmēra mērvienības"
 
 #: src/widgets/print.ui:163
 msgid "_Fill Space"
-msgstr "_Aizpildīt telpu"
+msgstr "_Aizpildīt laukumu"
 
 #: src/widgets/print.ui:174
 msgid "H_eight"
 msgstr "_Augstums"
 
-#: src/widgets/properties_view.rs:234
+#: src/widgets/properties_view.rs:292
 msgid "Unknown"
 msgstr "Nezināms"
 
 #. Translators: Addition of image being transparent to format name
-#: src/widgets/properties_view.rs:238
+#: src/widgets/properties_view.rs:296
 msgid ", transparent"
 msgstr ", caurspīdīgs"
 
 #. Translators: Addition of image being grayscale to format name
-#: src/widgets/properties_view.rs:243
+#: src/widgets/properties_view.rs:301
 msgid ", grayscale"
 msgstr ", pelēktoņu"
 
 #. Translators: Addition of bit size to format name
-#: src/widgets/properties_view.rs:248
-#| msgid "{}\\u{202F}mm"
+#: src/widgets/properties_view.rs:306
 msgid ", {}\\u{202F}bit"
 msgstr ", {}\\u{202F}biti"
 
-#: src/widgets/properties_view.rs:299
+#: src/widgets/properties_view.rs:323
+msgid "{}\\u{202F}\\u{D7}\\u{202F}{}"
+msgstr "{}\\u{202F}\\u{D7}\\u{202F}{}"
+
+#. Translators: Shorthand for centimeter
+#: src/widgets/properties_view.rs:362
+msgid " cm"
+msgstr " cm"
+
+#. Translators: Shorthand for inch
+#: src/widgets/properties_view.rs:366
+msgid "″"
+msgstr "″"
+
+#. Translators: Shorthand for meter
+#: src/widgets/properties_view.rs:370
+msgid " m"
+msgstr " m"
+
+#. Translators: Shorthand for millimeter
+#: src/widgets/properties_view.rs:374
+msgid " mm"
+msgstr " mm"
+
+#. Translators: Shorthand for pica (unit)
+#: src/widgets/properties_view.rs:378
+msgid " pc"
+msgstr " pc"
+
+#. Translators: Shorthand for pica (unit)
+#: src/widgets/properties_view.rs:382
+msgid " pt"
+msgstr " pt"
+
+#: src/widgets/properties_view.rs:394
+msgid "{}{}\\u{202F}\\u{D7}\\u{202F}{}{}"
+msgstr "{}{}\\u{202F}\\u{D7}\\u{202F}{}{}"
+
+#: src/widgets/properties_view.rs:411
+msgid "{}\\u{202F}DPI"
+msgstr "{}\\u{202F}DPI"
+
+#: src/widgets/properties_view.rs:415
+msgid "{}\\u{202F}DPI\\u{202F}\\u{D7}\\u{202F}{}\\u{202F}DPI"
+msgstr "{}\\u{202F}DPI\\u{202F}\\u{D7}\\u{202F}{}\\u{202F}DPI"
+
+#: src/widgets/properties_view.rs:443
 msgid "Image Coordinates Copied"
 msgstr "Attēla koordinātas ir nokopētas"
 
-#: src/widgets/properties_view.ui:19
+#: src/widgets/properties_view.ui:20
 msgid "Folder"
 msgstr "Mape"
 
-#: src/widgets/properties_view.ui:26
+#: src/widgets/properties_view.ui:28
 msgid "Open Containing Folder"
 msgstr "Atvērt saturošo mapi"
 
-#: src/widgets/properties_view.ui:39
+#: src/widgets/properties_view.ui:41
 msgid "URI"
 msgstr "URI"
 
-#: src/widgets/properties_view.ui:62
+#: src/widgets/properties_view.ui:66
+msgid "Physical Size"
+msgstr "Fiziskais izmērs"
+
+#: src/widgets/properties_view.ui:76
+msgid "Resolution"
+msgstr "Izšķirtspēja"
+
+#: src/widgets/properties_view.ui:86
 msgid "Image Format"
 msgstr "Attēla formāts"
 
-#: src/widgets/properties_view.ui:71
+#: src/widgets/properties_view.ui:96
 msgid "File Size"
 msgstr "Datnes izmērs"
 
-#: src/widgets/properties_view.ui:84
+#: src/widgets/properties_view.ui:110
 msgid "File Created"
 msgstr "Datne izveidota"
 
-#: src/widgets/properties_view.ui:93
+#: src/widgets/properties_view.ui:120
 msgid "File Modified"
 msgstr "Datne mainīta"
 
 #. Translators: This is a label for GPS coordinates
-#: src/widgets/properties_view.ui:106
+#: src/widgets/properties_view.ui:134
 msgid "Location"
 msgstr "Atrašanās vieta"
 
-#: src/widgets/properties_view.ui:116
+#: src/widgets/properties_view.ui:145
 msgid "Copy Coordinates"
-msgstr "Kopēt koordinātes"
+msgstr "Kopēt koordinātas"
 
-#: src/widgets/properties_view.ui:127
+#: src/widgets/properties_view.ui:156
 msgid "Open Location"
 msgstr "Atvērt atrašanās vietu"
 
-#: src/widgets/properties_view.ui:140
+#: src/widgets/properties_view.ui:169
 msgid "Originally Created"
 msgstr "Sākotnēji izveidots"
 
-#: src/widgets/properties_view.ui:149
+#: src/widgets/properties_view.ui:179
+msgid "Creator"
+msgstr "Autors"
+
+#: src/widgets/properties_view.ui:189
+msgid "Copyright"
+msgstr "Autortiesības"
+
+#: src/widgets/properties_view.ui:199
+msgid "Comment"
+msgstr "Komentārs"
+
+#: src/widgets/properties_view.ui:209
 msgid "Aperture"
 msgstr "Diafragma"
 
-#: src/widgets/properties_view.ui:158
+#: src/widgets/properties_view.ui:219
 msgid "Exposure"
 msgstr "Ekspozīcija"
 
-#: src/widgets/properties_view.ui:167
+#: src/widgets/properties_view.ui:229
 msgid "ISO"
 msgstr "ISO"
 
-#: src/widgets/properties_view.ui:176
+#: src/widgets/properties_view.ui:239
 msgid "Focal Length"
 msgstr "Fokusa attālums"
 
-#: src/widgets/properties_view.ui:185
+#: src/widgets/properties_view.ui:249
 msgid "Maker, Model"
 msgstr "Ražotājs, modelis"
 
-#: src/window.rs:568
-msgid "Supported image formats"
-msgstr "Atbalstītie attēlu formāti"
+#: src/widgets/properties_view.ui:259
+msgid "Lens"
+msgstr "Objektīvs"
 
-#: src/window.rs:574
-msgid "All files"
-msgstr "Visas datnes"
+#: src/widgets/properties_view.ui:269
+msgid "Software"
+msgstr "Programmatūra"
 
-#: src/window.rs:581
-msgid "Open Image"
-msgstr "Atvērt attēlu"
+#: src/widgets/properties_view.ui:279
+msgid "ICC Profile"
+msgstr "ICC profils"
 
-#: src/window.rs:667
-msgid "Image copied to clipboard"
-msgstr "Attēls nokopēts starpliktuvē"
+#: src/widgets/properties_view.ui:289
+msgid "CICP"
+msgstr "CICP"
 
-#: src/window.rs:688
-msgid "Image moved to trash"
-msgstr "Attēls pārvietots uz miskasti"
-
-#: src/window.rs:689
-msgid "Undo"
-msgstr "Atcelt"
-
-#: src/window.rs:715
-msgid "Failed to move image to trash"
-msgstr "Neizdevās attēlu pārvietot uz miskasti"
-
-#: src/window.rs:741
-msgid "Permanently Delete Image?"
-msgstr "Neatgriezeniski dzēst attēlu?"
-
-#: src/window.rs:743
-#| msgid "The image “{}” can only be deleted permanently."
-msgid "After deleting the image “{}” it will be permanently lost."
-msgstr "Pēc attēlu \"{}\" dzēšanas, tas būs neatgriezeniski zudis."
-
-#: src/window.rs:751
-msgid "Cancel"
-msgstr "Atcelt"
-
-#: src/window.rs:752
-msgid "Delete"
-msgstr "Dzēst"
-
-#: src/window.rs:763
-msgid "Failed to delete image"
-msgstr "Neizdevās izdzēst attēlu"
-
-#: src/window.ui:6
-msgid "_New Window"
-msgstr "Jau_ns logs"
-
-#: src/window.ui:10
-msgid "_Open…"
-msgstr "_Atvērt..."
-
-#: src/window.ui:46
-msgid "_Help"
-msgstr "_Palīdzība"
-
-#: src/window.ui:50
-msgid "_Keyboard Shortcuts"
-msgstr "_Tastatūras īsinājumtaustiņi"
-
-#: src/window.ui:54
-msgid "_About Image Viewer"
-msgstr "Par _attēla skatītāju"
-
-#: src/window.ui:85
-msgid "Copy to Clipboard"
-msgstr "Kopēt starpliktuvē"
-
-#: src/window.ui:92
-msgid "Move to Trash"
-msgstr "Pārvietot uz miskasti"
-
-#: src/window.ui:98
-msgid "Main Menu"
-msgstr "Galvenā izvēlne"
-
-#: src/window.ui:130
-msgid "Image Properties"
-msgstr "Attēla īpašības"
-
-#: src/window.ui:174
-msgid "View Images"
-msgstr "Skatīt attēlus"
-
-#: src/window.ui:175
-msgid "Drag and drop images here"
-msgstr "Pārvelciet attēlus uz šejieni"
-
-#: src/window.ui:179
-msgid "_Open Files…"
-msgstr "_Atvērt datnes..."
-
-#~ msgid "Center image horizontally"
-#~ msgstr "Centrēt attēlu horizontāli"
-
-#~ msgid "Center image vertically"
-#~ msgstr "Centrēt attēlu vertikāli"
-
-#~ msgid "Image Width"
-#~ msgstr "Attēla platums"
-
-#~ msgid "Image Scale"
-#~ msgstr "Attēla mērogs"
-
-#~ msgid "Left Margin"
-#~ msgstr "Kreisā atkāpe"
-
-#~ msgid "Length Unit"
-#~ msgstr "Garuma vienība"
-
-#~ msgid "_About Loupe"
-#~ msgstr "Par programmu"
-
-#~ msgid "Loupe"
-#~ msgstr "Loupe"
-
-#~ msgid "The Loupe Team"
-#~ msgstr "Loupe komanda"
-
-#~ msgid "Failed to read image file information"
-#~ msgstr "Kļūda nolasot faila informāciju"
-
-#~ msgid "Failed to decode image"
-#~ msgstr "Kļūda attēla atkodēšanā"
-
-#~ msgid "Unknown image format"
-#~ msgstr "Nezināms faila formāts"
-
-#~ msgid "Animated GIF"
-#~ msgstr "Animēts GIF"
-
-#~ msgid "Animated WebP"
-#~ msgstr "Animēts WebP"
-
-#~ msgid "Animated PNG"
-#~ msgstr "Animēts PNG"
-
-#~ msgid "Unknown image format: {}"
-#~ msgstr "Nezināms attēla formāts: {}"
-
-#~ msgid "Could not open image"
-#~ msgstr "Neizdevās atvērt attēlu"
-
-#~ msgid "Could not read image"
-#~ msgstr "Neizdevās nolasīt attēlu"
-
-
+#: src/widgets/window.rs:254
+msgid "Show Details"
+msgstr "Rādīt sīkāku informāciju"
